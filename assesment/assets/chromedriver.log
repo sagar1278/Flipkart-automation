@@ -1,0 +1,1052 @@
+[1778648311.445][INFO]: Starting ChromeDriver 148.0.7778.167 (65db666ac2cf205fcc36db8bb5b9cd87f94808ac-refs/branch-heads/7778@{#2783}) on port 44885
+[1778648311.446][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1778648311.474][INFO]: ChromeDriver was started successfully on port 44885
+[1778648311.545][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [ "--remote-allow-origins=*" ],
+            "binary": "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome",
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1778648311.546][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1778648311.546][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1778648311.547][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1778648311.547][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1778648311.547][INFO]: Launching chrome: /Applications/Google Chrome.app/Contents/MacOS/Google Chrome --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-allow-origins=* --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir=/var/folders/cv/pg7jwv5d59j_c036z_yjjh0w0000gn/T/org.chromium.Chromium.scoped_dir.m1dDpy data:,
+[1778648313.312][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1778648313.394][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "148.0.7778.97",
+      "chrome": {
+         "chromedriverVersion": "148.0.7778.167 (65db666ac2cf205fcc36db8bb5b9cd87f94808ac-refs/branch-heads/7778@{#2783})",
+         "userDataDir": "/var/folders/cv/pg7jwv5d59j_c036z_yjjh0w0000gn/T/org.chromium.Chromium.scoped_dir.m1dDpy"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:55036"
+      },
+      "goog:processID": 91776,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "mac",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "~~~": "..."
+   },
+   "sessionId": "bba1579a1c423d27b966c7e698f5e954"
+}
+[1778648313.480][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND MaximizeWindow {
+}
+[1778648313.481][INFO]: Waiting for pending navigations...
+[1778648313.482][INFO]: Done waiting for pending navigations. Status: ok
+[1778648313.802][INFO]: Waiting for pending navigations...
+[1778648313.802][INFO]: Done waiting for pending navigations. Status: ok
+[1778648313.802][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE MaximizeWindow {
+   "height": 820,
+   "width": 1440,
+   "x": 0,
+   "y": 30
+}
+[1778648313.807][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND Navigate {
+   "url": "https://www.flipkart.com/"
+}
+[1778648313.808][INFO]: Waiting for pending navigations...
+[1778648313.808][INFO]: Done waiting for pending navigations. Status: ok
+[1778648314.561][INFO]: Waiting for pending navigations...
+[1778648315.687][INFO]: Done waiting for pending navigations. Status: ok
+[1778648315.687][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE Navigate
+[1778648318.697][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "css selector",
+   "value": "button._2KpZ6l._2doB4z"
+}
+[1778648318.698][INFO]: Waiting for pending navigations...
+[1778648318.699][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.713][INFO]: Waiting for pending navigations...
+[1778648318.713][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.713][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement ERROR no such element: Unable to locate element: {"method":"css selector","selector":"button._2KpZ6l._2doB4z"}
+  (Session info: chrome=148.0.7778.97)
+[1778648318.727][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1778648318.727][INFO]: Waiting for pending navigations...
+[1778648318.728][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.735][INFO]: Waiting for pending navigations...
+[1778648318.736][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.736][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.4D78DDECE1200D50F863E0D4181C2432.e.72"
+}
+[1778648318.757][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.4D78DDECE1200D50F863E0D4181C2432.e.72"
+   } ],
+   "script": "/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){if(a instanceof Array)return\"array\";if(a instanceof Object)return b;var c=Object.prototype.toString.call(a);if(\"[object Window]\"==c)return\"object\";if(\"[object Array]\"==c||\"number\"==typeof a.length&&\"undefined\"!=typeof a.splice&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"splice\"))return\"array\";if(\"[object Function]\"==c||\"undefined\"!=typeof a.call&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"call\"))return\"function\"}else return\"null\";else if(\"function\"==\nb&&\"undefined\"==typeof a.call)return\"object\";return b}function ca(a,b){function c(){}c.prototype=b.prototype;a.prototype=new c;a.prototype.constructor=a};var da=Array.prototype.indexOf?function(a,b){return Array.prototype.indexOf.call(a,b,void 0)}:function(a,b){if(\"string\"===typeof a)return\"string\"!==typeof b||1!=b.length?-1:a.indexOf(b,0);for(var c=0;c\u003Ca.length;c++)if(c in a&&a[c]===b)return c;return-1},ea=Array.prototype.some?function(a,b){return Array.prototype.some.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&b.call(void 0,e[d],d,a))return!0;return!1},fa=Array.prototype.every?function(a,\nb){return Array.prototype.every.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&!b.call(void 0,e[d],d,a))return!1;return!0};var ha={aliceblue:\"#f0f8ff\",antiquewhite:\"#faebd7\",aqua:\"#00ffff\",aquamarine:\"#7fffd4\",azure:\"#f0ffff\",beige:\"#f5f5dc\",bisque:\"#ffe4c4\",black:\"#000000\",blanchedalmond:\"#ffebcd\",blue:\"#0000ff\",blueviolet:\"#8a2be2\",brown:\"#a52a2a\",burlywood:\"#deb887\",cadetblue:\"#5f9ea0\",chartreuse:\"#7fff00\",chocolate:\"#d2691e\",coral:\"#ff7f50\",cornflowerblue:\"#6495ed\",cornsilk:\"#fff8dc\",crimson:\"#dc143c\",cyan:\"#00ffff\",darkblue:\"#00008b\",darkcyan:\"#008b8b\",darkgoldenrod:\"#b8860b\",darkgray:\"#a9a9a9\",darkgreen:\"#006400\",\ndarkgrey:\"#a9a9a9\",darkkhaki:\"#bdb76b\",darkmagenta:\"#8b008b\",darkolivegreen:\"#556b2f\",darkorange:\"#ff8c00\",darkorchid:\"#9932cc\",darkred:\"#8b0000\",darksalmon:\"#e9967a\",darkseagreen:\"#8fbc8f\",darkslateblue:\"#483d8b\",darkslategray:\"#2f4f4f\",darkslategrey:\"#2f4f4f\",darkturquoise:\"#00ced1\",darkviolet:\"#9400d3\",deeppink:\"#ff1493\",deepskyblue:\"#00bfff\",dimgray:\"#696969\",dimgrey:\"#696969\",dodgerblue:\"#1e90ff\",firebrick:\"#b22222\",floralwhite:\"#fffaf0\",forestgreen:\"#228b22\",fuchsia:\"#ff00ff\",gainsboro:\"#dcdcdc\",\nghostwhite:\"#f8f8ff\",gold:\"#ffd700\",goldenrod:\"#daa520\",gray:\"#808080\",green:\"#008000\",greenyellow:\"#adff2f\",grey:\"#808080\",honeydew:\"#f0fff0\",hotpink:\"#ff69b4\",indianred:\"#cd5c5c\",indigo:\"#4b0082\",ivory:\"#fffff0\",khaki:\"#f0e68c\",lavender:\"#e6e6fa\",lavenderblush:\"#fff0f5\",lawngreen:\"#7cfc00\",lemonchiffon:\"#fffacd\",lightblue:\"#add8e6\",lightcoral:\"#f08080\",lightcyan:\"#e0ffff\",lightgoldenrodyellow:\"#fafad2\",lightgray:\"#d3d3d3\",lightgreen:\"#90ee90\",lightgrey:\"#d3d3d3\",lightpink:\"#ffb6c1\",lightsalmon:\"#ffa07a\",\nlightseagreen:\"#20b2aa\",lightskyblue:\"#87cefa\",lightslategray:\"#778899\",lightslategrey:\"#778899\",lightsteelblue:\"#b0c4de\",lightyellow:\"#ffffe0\",lime:\"#00ff00\",limegreen:\"#32cd32\",linen:\"#faf0e6\",magenta:\"#ff00ff\",maroon:\"#800000\",mediumaquamarine:\"#66cdaa\",mediumblue:\"#0000cd\",mediumorchid:\"#ba55d3\",mediumpurple:\"#9370db\",mediumseagreen:\"#3cb371\",mediumslateblue:\"#7b68ee\",mediumspringgreen:\"#00fa9a\",mediumturquoise:\"#48d1cc\",mediumvioletred:\"#c71585\",midnightblue:\"#191970\",mintcream:\"#f5fffa\",mistyrose:\"#ffe4e1\",\nmoccasin:\"#ffe4b5\",navajowhite:\"#ffdead\",navy:\"#000080\",oldlace:\"#fdf5e6\",olive:\"#808000\",olivedrab:\"#6b8e23\",orange:\"#ffa500\",orangered:\"#ff4500\",orchid:\"#da70d6\",palegoldenrod:\"#eee8aa\",palegreen:\"#98fb98\",paleturquoise:\"#afeeee\",palevioletred:\"#db7093\",papayawhip:\"#ffefd5\",peachpuff:\"#ffdab9\",peru:\"#cd853f\",pink:\"#ffc0cb\",plum:\"#dda0dd\",powderblue:\"#b0e0e6\",purple:\"#800080\",red:\"#ff0000\",rosybrown:\"#bc8f8f\",royalblue:\"#4169e1\",saddlebrown:\"#8b4513\",salmon:\"#fa8072\",sandybrown:\"#f4a460\",seagreen:\"#2e8b57\",\nseashell:\"#fff5ee\",sienna:\"#a0522d\",silver:\"#c0c0c0\",skyblue:\"#87ceeb\",slateblue:\"#6a5acd\",slategray:\"#708090\",slategrey:\"#708090\",snow:\"#fffafa\",springgreen:\"#00ff7f\",steelblue:\"#4682b4\",tan:\"#d2b48c\",teal:\"#008080\",thistle:\"#d8bfd8\",tomato:\"#ff6347\",turquoise:\"#40e0d0\",violet:\"#ee82ee\",wheat:\"#f5deb3\",white:\"#ffffff\",whitesmoke:\"#f5f5f5\",yellow:\"#ffff00\",yellowgreen:\"#9acd32\"};var ia=\"backgroundColor borderTopColor borderRightColor borderBottomColor borderLeftColor color outlineColor\".split(\" \"),ja=/#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])/,ka=/^#(?:[0-9a-f]{3}){1,2}$/i,la=/^(?:rgba)?\\((\\d{1,3}),\\s?(\\d{1,3}),\\s?(\\d{1,3}),\\s?(0|1|0\\.\\d*)\\)$/i,ma=/^(?:rgb)?\\((0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2})\\)$/i;function m(a,b){this.code=a;this.a=p[a]||r;this.message=b||\"\";a=this.a.replace(/((?:^|\\s+)[a-z])/g,function(c){return c.toUpperCase().replace(/^[\\s\\xa0]+/g,\"\")});b=a.length-5;if(0>b||a.indexOf(\"Error\",b)!=b)a+=\"Error\";this.name=a;a=Error(this.message);a.name=this.name;this.stack=a.stack||\"\"}ca(m,Error);var r=\"unknown error\",p={15:\"element not selectable\",11:\"element not visible\"};p[31]=r;p[30]=r;p[24]=\"invalid cookie domain\";p[29]=\"invalid element coordinates\";p[12]=\"invalid element state\";\np[32]=\"invalid selector\";p[51]=\"invalid selector\";p[52]=\"invalid selector\";p[17]=\"javascript error\";p[405]=\"unsupported operation\";p[34]=\"move target out of bounds\";p[27]=\"no such alert\";p[7]=\"no such element\";p[8]=\"no such frame\";p[23]=\"no such window\";p[28]=\"script timeout\";p[33]=\"session not created\";p[10]=\"stale element reference\";p[21]=\"timeout\";p[25]=\"unable to set cookie\";p[26]=\"unexpected alert open\";p[13]=r;p[9]=\"unknown command\";var u=String.prototype.trim?function(a){return a.trim()}:function(a){return/^[\\s\\xa0]*([\\s\\S]*?)[\\s\\xa0]*$/.exec(a)[1]};\nfunction na(a,b){var c=0;a=u(String(a)).split(\".\");b=u(String(b)).split(\".\");for(var e=Math.max(a.length,b.length),d=0;0==c&&d\u003Ce;d++){var f=a[d]||\"\",h=b[d]||\"\";do{f=/(\\d*)(\\D*)(.*)/.exec(f)||[\"\",\"\",\"\",\"\"];h=/(\\d*)(\\D*)(.*)/.exec(h)||[\"\",\"\",\"\",\"\"];if(0==f[0].length&&0==h[0].length)break;c=v(0==f[1].length?0:parseInt(f[1],10),0==h[1].length?0:parseInt(h[1],10))||v(0==f[2].length,0==h[2].length)||v(f[2],h[2]);f=f[3];h=h[3]}while(0==c)}return c}function v(a,b){return a\u003Cb?-1:a>b?1:0};var w;a:{var oa=g.navigator;if(oa){var sa=oa.userAgent;if(sa){w=sa;break a}}w=\"\"}function x(a){return-1!=w.indexOf(a)};function y(){return x(\"Firefox\")||x(\"FxiOS\")}function A(){return(x(\"Chrome\")||x(\"CriOS\"))&&!x(\"Edge\")};function ta(a){return String(a).replace(/\\-([a-z])/g,function(b,c){return c.toUpperCase()})};function B(){return x(\"iPhone\")&&!x(\"iPod\")&&!x(\"iPad\")};function ua(a,b){var c=va;return Object.prototype.hasOwnProperty.call(c,a)?c[a]:c[a]=b(a)};var wa=x(\"Opera\"),C=x(\"Trident\")||x(\"MSIE\"),xa=x(\"Edge\"),ya=x(\"Gecko\")&&!(-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\"))&&!(x(\"Trident\")||x(\"MSIE\"))&&!x(\"Edge\"),za=-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\");function Aa(){var a=g.document;return a?a.documentMode:void 0}var E;\na:{var F=\"\",G=function(){var a=w;if(ya)return/rv:([^\\);]+)(\\)|;)/.exec(a);if(xa)return/Edge\\/([\\d\\.]+)/.exec(a);if(C)return/\\b(?:MSIE|rv)[: ]([^\\);]+)(\\)|;)/.exec(a);if(za)return/WebKit\\/(\\S+)/.exec(a);if(wa)return/(?:Version)[ \\/]?(\\S+)/.exec(a)}();G&&(F=G?G[1]:\"\");if(C){var H=Aa();if(null!=H&&H>parseFloat(F)){E=String(H);break a}}E=F}var va={};function Ba(a){return ua(a,function(){return 0\u003C=na(E,a)})}var I;I=g.document&&C?Aa():void 0;var Ca=y(),Da=B()||x(\"iPod\"),Ea=x(\"iPad\"),Fa=x(\"Android\")&&!(A()||y()||x(\"Opera\")||x(\"Silk\")),Ga=A(),Ha=x(\"Safari\")&&!(A()||x(\"Coast\")||x(\"Opera\")||x(\"Edge\")||x(\"Edg/\")||x(\"OPR\")||y()||x(\"Silk\")||x(\"Android\"))&&!(B()||x(\"iPad\")||x(\"iPod\"));function J(a){return(a=a.exec(w))?a[1]:\"\"}(function(){if(Ca)return J(/Firefox\\/([0-9.]+)/);if(C||xa||wa)return E;if(Ga)return B()||x(\"iPad\")||x(\"iPod\")?J(/CriOS\\/([0-9.]+)/):J(/Chrome\\/([0-9.]+)/);if(Ha&&!(B()||x(\"iPad\")||x(\"iPod\")))return J(/Version\\/([0-9.]+)/);if(Da||Ea){var a=/Version\\/(\\S+).*Mobile\\/(\\S+)/.exec(w);if(a)return a[1]+\".\"+a[2]}else if(Fa)return(a=J(/Android\\s+([0-9.]+)/))?a:J(/Version\\/([0-9.]+)/);return\"\"})();var K;if(K=C)K=!(9\u003C=Number(I));var Ia=K;function L(a,b){this.x=void 0!==a?a:0;this.y=void 0!==b?b:0}L.prototype.ceil=function(){this.x=Math.ceil(this.x);this.y=Math.ceil(this.y);return this};L.prototype.floor=function(){this.x=Math.floor(this.x);this.y=Math.floor(this.y);return this};L.prototype.round=function(){this.x=Math.round(this.x);this.y=Math.round(this.y);return this};function M(a,b){this.width=a;this.height=b}M.prototype.aspectRatio=function(){return this.width/this.height};M.prototype.ceil=function(){this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};M.prototype.floor=function(){this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};M.prototype.round=function(){this.width=Math.round(this.width);this.height=Math.round(this.height);return this};function N(a){return 9==a.nodeType?a:a.ownerDocument||a.document}function Ja(a,b){a&&(a=a.parentNode);for(var c=0;a;){if(b(a))return a;a=a.parentNode;c++}return null}function Ka(a){this.a=a||g.document||document};function P(a,b){b&&\"string\"!==typeof b&&(b=b.toString());return!!a&&1==a.nodeType&&(!b||a.tagName.toUpperCase()==b)};function Q(a,b,c,e){this.f=a;this.a=b;this.b=c;this.c=e}Q.prototype.ceil=function(){this.f=Math.ceil(this.f);this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.c=Math.ceil(this.c);return this};Q.prototype.floor=function(){this.f=Math.floor(this.f);this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.c=Math.floor(this.c);return this};Q.prototype.round=function(){this.f=Math.round(this.f);this.a=Math.round(this.a);this.b=Math.round(this.b);this.c=Math.round(this.c);return this};function R(a,b,c,e){this.a=a;this.b=b;this.width=c;this.height=e}R.prototype.ceil=function(){this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};R.prototype.floor=function(){this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};\nR.prototype.round=function(){this.a=Math.round(this.a);this.b=Math.round(this.b);this.width=Math.round(this.width);this.height=Math.round(this.height);return this};var La=\"function\"===typeof ShadowRoot;function S(a){for(a=a.parentNode;a&&1!=a.nodeType&&9!=a.nodeType&&11!=a.nodeType;)a=a.parentNode;return P(a)?a:null}\nfunction T(a,b){b=ta(b);if(\"float\"==b||\"cssFloat\"==b||\"styleFloat\"==b)b=Ia?\"styleFloat\":\"cssFloat\";a:{var c=b;var e=N(a);if(e.defaultView&&e.defaultView.getComputedStyle&&(e=e.defaultView.getComputedStyle(a,null))){c=e[c]||e.getPropertyValue(c)||\"\";break a}c=\"\"}a=c||Ma(a,b);if(null===a)a=null;else if(0\u003C=da(ia,b)){b:{var d=a.match(la);if(d&&(b=Number(d[1]),c=Number(d[2]),e=Number(d[3]),d=Number(d[4]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e&&0\u003C=d&&1>=d)){b=[b,c,e,d];break b}b=null}if(!b)b:{if(e=a.match(ma))if(b=\nNumber(e[1]),c=Number(e[2]),e=Number(e[3]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e){b=[b,c,e,1];break b}b=null}if(!b)b:{b=a.toLowerCase();c=ha[b.toLowerCase()];if(!c&&(c=\"#\"==b.charAt(0)?b:\"#\"+b,4==c.length&&(c=c.replace(ja,\"#$1$1$2$2$3$3\")),!ka.test(c))){b=null;break b}b=[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16),1]}a=b?\"rgba(\"+b.join(\", \")+\")\":a}return a}\nfunction Ma(a,b){var c=a.currentStyle||a.style,e=c[b];void 0===e&&\"function\"==aa(c.getPropertyValue)&&(e=c.getPropertyValue(b));return\"inherit\"!=e?void 0!==e?e:null:(a=S(a))?Ma(a,b):null}\nfunction U(a,b,c){function e(h){var n=V(h);return 0\u003Cn.height&&0\u003Cn.width?!0:P(h,\"PATH\")&&(0\u003Cn.height||0\u003Cn.width)?(h=T(h,\"stroke-width\"),!!h&&0\u003CparseInt(h,10)):\"hidden\"!=T(h,\"overflow\")&&ea(h.childNodes,function(D){return 3==D.nodeType||P(D)&&e(D)})}function d(h){return Na(h)==W&&fa(h.childNodes,function(n){return!P(n)||d(n)||!e(n)})}if(!P(a))throw Error(\"Argument to isShown must be of type Element\");if(P(a,\"BODY\"))return!0;if(P(a,\"OPTION\")||P(a,\"OPTGROUP\"))return a=Ja(a,function(h){return P(h,\"SELECT\")}),\n!!a&&U(a,!0,c);var f=Oa(a);if(f)return!!f.image&&0\u003Cf.rect.width&&0\u003Cf.rect.height&&U(f.image,b,c);if(P(a,\"INPUT\")&&\"hidden\"==a.type.toLowerCase()||P(a,\"NOSCRIPT\"))return!1;f=T(a,\"visibility\");return\"collapse\"!=f&&\"hidden\"!=f&&c(a)&&(b||0!=Pa(a))&&e(a)?!d(a):!1}var W=\"hidden\";\nfunction Na(a){function b(k){function l(ba){if(ba==h)return!0;var pa=T(ba,\"display\");return 0==pa.lastIndexOf(\"inline\",0)||\"contents\"==pa||\"absolute\"==qa&&\"static\"==T(ba,\"position\")?!1:!0}var qa=T(k,\"position\");if(\"fixed\"==qa)return ra=!0,k==h?null:h;for(k=S(k);k&&!l(k);)k=S(k);return k}function c(k){var l=k;if(\"visible\"==D)if(k==h&&n)l=n;else if(k==n)return{x:\"visible\",y:\"visible\"};l={x:T(l,\"overflow-x\"),y:T(l,\"overflow-y\")};k==h&&(l.x=\"visible\"==l.x?\"auto\":l.x,l.y=\"visible\"==l.y?\"auto\":l.y);return l}\nfunction e(k){if(k==h){var l=(new Ka(f)).a;k=l.scrollingElement?l.scrollingElement:za||\"CSS1Compat\"!=l.compatMode?l.body||l.documentElement:l.documentElement;l=l.parentWindow||l.defaultView;k=C&&Ba(\"10\")&&l.pageYOffset!=k.scrollTop?new L(k.scrollLeft,k.scrollTop):new L(l.pageXOffset||k.scrollLeft,l.pageYOffset||k.scrollTop)}else k=new L(k.scrollLeft,k.scrollTop);return k}var d=Qa(a),f=N(a),h=f.documentElement,n=f.body,D=T(h,\"overflow\"),ra;for(a=b(a);a;a=b(a)){var q=c(a);if(\"visible\"!=q.x||\"visible\"!=\nq.y){var t=V(a);if(0==t.width||0==t.height)return W;var z=d.a\u003Ct.a,O=d.b\u003Ct.b;if(z&&\"hidden\"==q.x||O&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||O&&\"visible\"!=q.y){z=e(a);O=d.b\u003Ct.b-z.y;if(d.a\u003Ct.a-z.x&&\"visible\"!=q.x||O&&\"visible\"!=q.x)return W;d=Na(a);return d==W?W:\"scroll\"}z=d.c>=t.a+t.width;t=d.f>=t.b+t.height;if(z&&\"hidden\"==q.x||t&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||t&&\"visible\"!=q.y){if(ra&&(q=e(a),d.c>=h.scrollWidth-q.x||d.a>=h.scrollHeight-q.y))return W;d=Na(a);return d==W?W:\"scroll\"}}}return\"none\"}\nfunction V(a){var b=Oa(a);if(b)return b.rect;if(P(a,\"HTML\"))return a=N(a),a=((a?a.parentWindow||a.defaultView:window)||window).document,a=\"CSS1Compat\"==a.compatMode?a.documentElement:a.body,a=new M(a.clientWidth,a.clientHeight),new R(0,0,a.width,a.height);try{var c=a.getBoundingClientRect()}catch(e){return new R(0,0,0,0)}b=new R(c.left,c.top,c.right-c.left,c.bottom-c.top);C&&a.ownerDocument.body&&(a=N(a),b.a-=a.documentElement.clientLeft+a.body.clientLeft,b.b-=a.documentElement.clientTop+a.body.clientTop);\nreturn b}\nfunction Oa(a){var b=P(a,\"MAP\");if(!b&&!P(a,\"AREA\"))return null;var c=b?a:P(a.parentNode,\"MAP\")?a.parentNode:null,e=null,d=null;if(c&&c.name){e='*[usemap=\"#'+c.name+'\"]';c=N(c);var f;if(f=\"function\"!=aa(c.querySelector)&&C&&(C?0\u003C=na(I,8):Ba(8))){f=c.querySelector;var h=typeof f;f=!(\"object\"==h&&null!=f||\"function\"==h)}if(f)throw Error(\"CSS selection is not supported\");if(!e)throw new m(32,\"No selector specified\");e=u(e);try{var n=c.querySelector(e)}catch(D){throw new m(32,\"An invalid or illegal selector was specified\");}if(e=\nn&&1==n.nodeType?n:null)d=V(e),b||\"default\"==a.shape.toLowerCase()||(a=Ra(a),b=Math.min(Math.max(a.a,0),d.width),n=Math.min(Math.max(a.b,0),d.height),d=new R(b+d.a,n+d.b,Math.min(a.width,d.width-b),Math.min(a.height,d.height-n)))}return{image:e,rect:d||new R(0,0,0,0)}}\nfunction Ra(a){var b=a.shape.toLowerCase();a=a.coords.split(\",\");if(\"rect\"==b&&4==a.length){b=a[0];var c=a[1];return new R(b,c,a[2]-b,a[3]-c)}if(\"circle\"==b&&3==a.length)return b=a[2],new R(a[0]-b,a[1]-b,2*b,2*b);if(\"poly\"==b&&2\u003Ca.length){b=a[0];c=a[1];for(var e=b,d=c,f=2;f+1\u003Ca.length;f+=2)b=Math.min(b,a[f]),e=Math.max(e,a[f]),c=Math.min(c,a[f+1]),d=Math.max(d,a[f+1]);return new R(b,c,e-b,d-c)}return new R(0,0,0,0)}function Qa(a){a=V(a);return new Q(a.b,a.a+a.width,a.b+a.height,a.a)}\nfunction Pa(a){if(Ia){if(\"relative\"==T(a,\"position\"))return 1;a=T(a,\"filter\");return(a=a.match(/^alpha\\(opacity=(\\d*)\\)/)||a.match(/^progid:DXImageTransform.Microsoft.Alpha\\(Opacity=(\\d*)\\)/))?Number(a[1])/100:1}return Sa(a)}function Sa(a){var b=1,c=T(a,\"opacity\");c&&(b=Number(c));(a=S(a))&&(b*=Sa(a));return b};function Ta(a,b){function c(e){if(P(e)&&\"none\"==T(e,\"display\"))return!1;var d;if((d=e.parentNode)&&d.shadowRoot&&void 0!==e.assignedSlot)d=e.assignedSlot?e.assignedSlot.parentNode:null;else if(e.getDestinationInsertionPoints){var f=e.getDestinationInsertionPoints();0\u003Cf.length&&(d=f[f.length-1])}if(La&&d instanceof ShadowRoot){if(d.host.shadowRoot&&d.host.shadowRoot!==d)return!1;d=d.host}return!d||9!=d.nodeType&&11!=d.nodeType?d&&P(d,\"DETAILS\")&&!d.open&&!P(e,\"SUMMARY\")?!1:!!d&&c(d):!0}return U(a,\n!!b,c)}var X=[\"_\"],Y=g;X[0]in Y||\"undefined\"==typeof Y.execScript||Y.execScript(\"var \"+X[0]);for(var Z;X.length&&(Z=X.shift());)X.length||void 0===Ta?Y[Z]&&Y[Z]!==Object.prototype[Z]?Y=Y[Z]:Y=Y[Z]={}:Y[Z]=Ta;; return this._.apply(null,arguments);}).apply({navigator:typeof window!='undefined'?window.navigator:null,document:typeof window!='undefined'?window.document:null}, arguments);}\n).apply(null, arguments);"
+}
+[1778648318.757][INFO]: Waiting for pending navigations...
+[1778648318.758][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.764][INFO]: Waiting for pending navigations...
+[1778648318.764][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.764][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript true
+[1778648318.767][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ClearElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.4D78DDECE1200D50F863E0D4181C2432.e.72"
+}
+[1778648318.767][INFO]: Waiting for pending navigations...
+[1778648318.767][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.779][INFO]: 
+	=== NOTE: ===
+	The Clear command in ChromeDriver 2.43 and above
+	has been updated to conform to the current standard,
+	including raising blur event after clearing.
+
+[1778648318.784][INFO]: Waiting for pending navigations...
+[1778648318.784][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.784][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ClearElement
+[1778648318.787][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND TypeElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.4D78DDECE1200D50F863E0D4181C2432.e.72",
+   "text": "Washing Machine",
+   "value": [ "W", "a", "s", "h", "i", "n", "g", " ", "M", "a", "c", "h", "i", "n", "e" ]
+}
+[1778648318.787][INFO]: Waiting for pending navigations...
+[1778648318.787][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.855][INFO]: Waiting for pending navigations...
+[1778648318.862][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.862][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE TypeElement
+[1778648318.865][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND TypeElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.4D78DDECE1200D50F863E0D4181C2432.e.72",
+   "text": "",
+   "value": [ "" ]
+}
+[1778648318.865][INFO]: Waiting for pending navigations...
+[1778648318.865][INFO]: Done waiting for pending navigations. Status: ok
+[1778648318.882][INFO]: Waiting for pending navigations...
+[1778648320.615][INFO]: Done waiting for pending navigations. Status: ok
+[1778648320.615][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE TypeElement
+[1778648325.624][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[contains(text(),'Popularity')]"
+}
+[1778648325.624][INFO]: Waiting for pending navigations...
+[1778648325.625][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.632][INFO]: Waiting for pending navigations...
+[1778648325.632][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.632][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.57134E714924A842D954CAAD1C56A474.e.1572"
+}
+[1778648325.634][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[contains(text(),'Popularity')]"
+}
+[1778648325.634][INFO]: Waiting for pending navigations...
+[1778648325.634][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.637][INFO]: Waiting for pending navigations...
+[1778648325.637][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.637][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.57134E714924A842D954CAAD1C56A474.e.1572"
+}
+[1778648325.640][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.57134E714924A842D954CAAD1C56A474.e.1572"
+   } ],
+   "script": "/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){if(a instanceof Array)return\"array\";if(a instanceof Object)return b;var c=Object.prototype.toString.call(a);if(\"[object Window]\"==c)return\"object\";if(\"[object Array]\"==c||\"number\"==typeof a.length&&\"undefined\"!=typeof a.splice&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"splice\"))return\"array\";if(\"[object Function]\"==c||\"undefined\"!=typeof a.call&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"call\"))return\"function\"}else return\"null\";else if(\"function\"==\nb&&\"undefined\"==typeof a.call)return\"object\";return b}function ca(a,b){function c(){}c.prototype=b.prototype;a.prototype=new c;a.prototype.constructor=a};var da=Array.prototype.indexOf?function(a,b){return Array.prototype.indexOf.call(a,b,void 0)}:function(a,b){if(\"string\"===typeof a)return\"string\"!==typeof b||1!=b.length?-1:a.indexOf(b,0);for(var c=0;c\u003Ca.length;c++)if(c in a&&a[c]===b)return c;return-1},ea=Array.prototype.some?function(a,b){return Array.prototype.some.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&b.call(void 0,e[d],d,a))return!0;return!1},fa=Array.prototype.every?function(a,\nb){return Array.prototype.every.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&!b.call(void 0,e[d],d,a))return!1;return!0};var ha={aliceblue:\"#f0f8ff\",antiquewhite:\"#faebd7\",aqua:\"#00ffff\",aquamarine:\"#7fffd4\",azure:\"#f0ffff\",beige:\"#f5f5dc\",bisque:\"#ffe4c4\",black:\"#000000\",blanchedalmond:\"#ffebcd\",blue:\"#0000ff\",blueviolet:\"#8a2be2\",brown:\"#a52a2a\",burlywood:\"#deb887\",cadetblue:\"#5f9ea0\",chartreuse:\"#7fff00\",chocolate:\"#d2691e\",coral:\"#ff7f50\",cornflowerblue:\"#6495ed\",cornsilk:\"#fff8dc\",crimson:\"#dc143c\",cyan:\"#00ffff\",darkblue:\"#00008b\",darkcyan:\"#008b8b\",darkgoldenrod:\"#b8860b\",darkgray:\"#a9a9a9\",darkgreen:\"#006400\",\ndarkgrey:\"#a9a9a9\",darkkhaki:\"#bdb76b\",darkmagenta:\"#8b008b\",darkolivegreen:\"#556b2f\",darkorange:\"#ff8c00\",darkorchid:\"#9932cc\",darkred:\"#8b0000\",darksalmon:\"#e9967a\",darkseagreen:\"#8fbc8f\",darkslateblue:\"#483d8b\",darkslategray:\"#2f4f4f\",darkslategrey:\"#2f4f4f\",darkturquoise:\"#00ced1\",darkviolet:\"#9400d3\",deeppink:\"#ff1493\",deepskyblue:\"#00bfff\",dimgray:\"#696969\",dimgrey:\"#696969\",dodgerblue:\"#1e90ff\",firebrick:\"#b22222\",floralwhite:\"#fffaf0\",forestgreen:\"#228b22\",fuchsia:\"#ff00ff\",gainsboro:\"#dcdcdc\",\nghostwhite:\"#f8f8ff\",gold:\"#ffd700\",goldenrod:\"#daa520\",gray:\"#808080\",green:\"#008000\",greenyellow:\"#adff2f\",grey:\"#808080\",honeydew:\"#f0fff0\",hotpink:\"#ff69b4\",indianred:\"#cd5c5c\",indigo:\"#4b0082\",ivory:\"#fffff0\",khaki:\"#f0e68c\",lavender:\"#e6e6fa\",lavenderblush:\"#fff0f5\",lawngreen:\"#7cfc00\",lemonchiffon:\"#fffacd\",lightblue:\"#add8e6\",lightcoral:\"#f08080\",lightcyan:\"#e0ffff\",lightgoldenrodyellow:\"#fafad2\",lightgray:\"#d3d3d3\",lightgreen:\"#90ee90\",lightgrey:\"#d3d3d3\",lightpink:\"#ffb6c1\",lightsalmon:\"#ffa07a\",\nlightseagreen:\"#20b2aa\",lightskyblue:\"#87cefa\",lightslategray:\"#778899\",lightslategrey:\"#778899\",lightsteelblue:\"#b0c4de\",lightyellow:\"#ffffe0\",lime:\"#00ff00\",limegreen:\"#32cd32\",linen:\"#faf0e6\",magenta:\"#ff00ff\",maroon:\"#800000\",mediumaquamarine:\"#66cdaa\",mediumblue:\"#0000cd\",mediumorchid:\"#ba55d3\",mediumpurple:\"#9370db\",mediumseagreen:\"#3cb371\",mediumslateblue:\"#7b68ee\",mediumspringgreen:\"#00fa9a\",mediumturquoise:\"#48d1cc\",mediumvioletred:\"#c71585\",midnightblue:\"#191970\",mintcream:\"#f5fffa\",mistyrose:\"#ffe4e1\",\nmoccasin:\"#ffe4b5\",navajowhite:\"#ffdead\",navy:\"#000080\",oldlace:\"#fdf5e6\",olive:\"#808000\",olivedrab:\"#6b8e23\",orange:\"#ffa500\",orangered:\"#ff4500\",orchid:\"#da70d6\",palegoldenrod:\"#eee8aa\",palegreen:\"#98fb98\",paleturquoise:\"#afeeee\",palevioletred:\"#db7093\",papayawhip:\"#ffefd5\",peachpuff:\"#ffdab9\",peru:\"#cd853f\",pink:\"#ffc0cb\",plum:\"#dda0dd\",powderblue:\"#b0e0e6\",purple:\"#800080\",red:\"#ff0000\",rosybrown:\"#bc8f8f\",royalblue:\"#4169e1\",saddlebrown:\"#8b4513\",salmon:\"#fa8072\",sandybrown:\"#f4a460\",seagreen:\"#2e8b57\",\nseashell:\"#fff5ee\",sienna:\"#a0522d\",silver:\"#c0c0c0\",skyblue:\"#87ceeb\",slateblue:\"#6a5acd\",slategray:\"#708090\",slategrey:\"#708090\",snow:\"#fffafa\",springgreen:\"#00ff7f\",steelblue:\"#4682b4\",tan:\"#d2b48c\",teal:\"#008080\",thistle:\"#d8bfd8\",tomato:\"#ff6347\",turquoise:\"#40e0d0\",violet:\"#ee82ee\",wheat:\"#f5deb3\",white:\"#ffffff\",whitesmoke:\"#f5f5f5\",yellow:\"#ffff00\",yellowgreen:\"#9acd32\"};var ia=\"backgroundColor borderTopColor borderRightColor borderBottomColor borderLeftColor color outlineColor\".split(\" \"),ja=/#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])/,ka=/^#(?:[0-9a-f]{3}){1,2}$/i,la=/^(?:rgba)?\\((\\d{1,3}),\\s?(\\d{1,3}),\\s?(\\d{1,3}),\\s?(0|1|0\\.\\d*)\\)$/i,ma=/^(?:rgb)?\\((0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2})\\)$/i;function m(a,b){this.code=a;this.a=p[a]||r;this.message=b||\"\";a=this.a.replace(/((?:^|\\s+)[a-z])/g,function(c){return c.toUpperCase().replace(/^[\\s\\xa0]+/g,\"\")});b=a.length-5;if(0>b||a.indexOf(\"Error\",b)!=b)a+=\"Error\";this.name=a;a=Error(this.message);a.name=this.name;this.stack=a.stack||\"\"}ca(m,Error);var r=\"unknown error\",p={15:\"element not selectable\",11:\"element not visible\"};p[31]=r;p[30]=r;p[24]=\"invalid cookie domain\";p[29]=\"invalid element coordinates\";p[12]=\"invalid element state\";\np[32]=\"invalid selector\";p[51]=\"invalid selector\";p[52]=\"invalid selector\";p[17]=\"javascript error\";p[405]=\"unsupported operation\";p[34]=\"move target out of bounds\";p[27]=\"no such alert\";p[7]=\"no such element\";p[8]=\"no such frame\";p[23]=\"no such window\";p[28]=\"script timeout\";p[33]=\"session not created\";p[10]=\"stale element reference\";p[21]=\"timeout\";p[25]=\"unable to set cookie\";p[26]=\"unexpected alert open\";p[13]=r;p[9]=\"unknown command\";var u=String.prototype.trim?function(a){return a.trim()}:function(a){return/^[\\s\\xa0]*([\\s\\S]*?)[\\s\\xa0]*$/.exec(a)[1]};\nfunction na(a,b){var c=0;a=u(String(a)).split(\".\");b=u(String(b)).split(\".\");for(var e=Math.max(a.length,b.length),d=0;0==c&&d\u003Ce;d++){var f=a[d]||\"\",h=b[d]||\"\";do{f=/(\\d*)(\\D*)(.*)/.exec(f)||[\"\",\"\",\"\",\"\"];h=/(\\d*)(\\D*)(.*)/.exec(h)||[\"\",\"\",\"\",\"\"];if(0==f[0].length&&0==h[0].length)break;c=v(0==f[1].length?0:parseInt(f[1],10),0==h[1].length?0:parseInt(h[1],10))||v(0==f[2].length,0==h[2].length)||v(f[2],h[2]);f=f[3];h=h[3]}while(0==c)}return c}function v(a,b){return a\u003Cb?-1:a>b?1:0};var w;a:{var oa=g.navigator;if(oa){var sa=oa.userAgent;if(sa){w=sa;break a}}w=\"\"}function x(a){return-1!=w.indexOf(a)};function y(){return x(\"Firefox\")||x(\"FxiOS\")}function A(){return(x(\"Chrome\")||x(\"CriOS\"))&&!x(\"Edge\")};function ta(a){return String(a).replace(/\\-([a-z])/g,function(b,c){return c.toUpperCase()})};function B(){return x(\"iPhone\")&&!x(\"iPod\")&&!x(\"iPad\")};function ua(a,b){var c=va;return Object.prototype.hasOwnProperty.call(c,a)?c[a]:c[a]=b(a)};var wa=x(\"Opera\"),C=x(\"Trident\")||x(\"MSIE\"),xa=x(\"Edge\"),ya=x(\"Gecko\")&&!(-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\"))&&!(x(\"Trident\")||x(\"MSIE\"))&&!x(\"Edge\"),za=-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\");function Aa(){var a=g.document;return a?a.documentMode:void 0}var E;\na:{var F=\"\",G=function(){var a=w;if(ya)return/rv:([^\\);]+)(\\)|;)/.exec(a);if(xa)return/Edge\\/([\\d\\.]+)/.exec(a);if(C)return/\\b(?:MSIE|rv)[: ]([^\\);]+)(\\)|;)/.exec(a);if(za)return/WebKit\\/(\\S+)/.exec(a);if(wa)return/(?:Version)[ \\/]?(\\S+)/.exec(a)}();G&&(F=G?G[1]:\"\");if(C){var H=Aa();if(null!=H&&H>parseFloat(F)){E=String(H);break a}}E=F}var va={};function Ba(a){return ua(a,function(){return 0\u003C=na(E,a)})}var I;I=g.document&&C?Aa():void 0;var Ca=y(),Da=B()||x(\"iPod\"),Ea=x(\"iPad\"),Fa=x(\"Android\")&&!(A()||y()||x(\"Opera\")||x(\"Silk\")),Ga=A(),Ha=x(\"Safari\")&&!(A()||x(\"Coast\")||x(\"Opera\")||x(\"Edge\")||x(\"Edg/\")||x(\"OPR\")||y()||x(\"Silk\")||x(\"Android\"))&&!(B()||x(\"iPad\")||x(\"iPod\"));function J(a){return(a=a.exec(w))?a[1]:\"\"}(function(){if(Ca)return J(/Firefox\\/([0-9.]+)/);if(C||xa||wa)return E;if(Ga)return B()||x(\"iPad\")||x(\"iPod\")?J(/CriOS\\/([0-9.]+)/):J(/Chrome\\/([0-9.]+)/);if(Ha&&!(B()||x(\"iPad\")||x(\"iPod\")))return J(/Version\\/([0-9.]+)/);if(Da||Ea){var a=/Version\\/(\\S+).*Mobile\\/(\\S+)/.exec(w);if(a)return a[1]+\".\"+a[2]}else if(Fa)return(a=J(/Android\\s+([0-9.]+)/))?a:J(/Version\\/([0-9.]+)/);return\"\"})();var K;if(K=C)K=!(9\u003C=Number(I));var Ia=K;function L(a,b){this.x=void 0!==a?a:0;this.y=void 0!==b?b:0}L.prototype.ceil=function(){this.x=Math.ceil(this.x);this.y=Math.ceil(this.y);return this};L.prototype.floor=function(){this.x=Math.floor(this.x);this.y=Math.floor(this.y);return this};L.prototype.round=function(){this.x=Math.round(this.x);this.y=Math.round(this.y);return this};function M(a,b){this.width=a;this.height=b}M.prototype.aspectRatio=function(){return this.width/this.height};M.prototype.ceil=function(){this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};M.prototype.floor=function(){this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};M.prototype.round=function(){this.width=Math.round(this.width);this.height=Math.round(this.height);return this};function N(a){return 9==a.nodeType?a:a.ownerDocument||a.document}function Ja(a,b){a&&(a=a.parentNode);for(var c=0;a;){if(b(a))return a;a=a.parentNode;c++}return null}function Ka(a){this.a=a||g.document||document};function P(a,b){b&&\"string\"!==typeof b&&(b=b.toString());return!!a&&1==a.nodeType&&(!b||a.tagName.toUpperCase()==b)};function Q(a,b,c,e){this.f=a;this.a=b;this.b=c;this.c=e}Q.prototype.ceil=function(){this.f=Math.ceil(this.f);this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.c=Math.ceil(this.c);return this};Q.prototype.floor=function(){this.f=Math.floor(this.f);this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.c=Math.floor(this.c);return this};Q.prototype.round=function(){this.f=Math.round(this.f);this.a=Math.round(this.a);this.b=Math.round(this.b);this.c=Math.round(this.c);return this};function R(a,b,c,e){this.a=a;this.b=b;this.width=c;this.height=e}R.prototype.ceil=function(){this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};R.prototype.floor=function(){this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};\nR.prototype.round=function(){this.a=Math.round(this.a);this.b=Math.round(this.b);this.width=Math.round(this.width);this.height=Math.round(this.height);return this};var La=\"function\"===typeof ShadowRoot;function S(a){for(a=a.parentNode;a&&1!=a.nodeType&&9!=a.nodeType&&11!=a.nodeType;)a=a.parentNode;return P(a)?a:null}\nfunction T(a,b){b=ta(b);if(\"float\"==b||\"cssFloat\"==b||\"styleFloat\"==b)b=Ia?\"styleFloat\":\"cssFloat\";a:{var c=b;var e=N(a);if(e.defaultView&&e.defaultView.getComputedStyle&&(e=e.defaultView.getComputedStyle(a,null))){c=e[c]||e.getPropertyValue(c)||\"\";break a}c=\"\"}a=c||Ma(a,b);if(null===a)a=null;else if(0\u003C=da(ia,b)){b:{var d=a.match(la);if(d&&(b=Number(d[1]),c=Number(d[2]),e=Number(d[3]),d=Number(d[4]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e&&0\u003C=d&&1>=d)){b=[b,c,e,d];break b}b=null}if(!b)b:{if(e=a.match(ma))if(b=\nNumber(e[1]),c=Number(e[2]),e=Number(e[3]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e){b=[b,c,e,1];break b}b=null}if(!b)b:{b=a.toLowerCase();c=ha[b.toLowerCase()];if(!c&&(c=\"#\"==b.charAt(0)?b:\"#\"+b,4==c.length&&(c=c.replace(ja,\"#$1$1$2$2$3$3\")),!ka.test(c))){b=null;break b}b=[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16),1]}a=b?\"rgba(\"+b.join(\", \")+\")\":a}return a}\nfunction Ma(a,b){var c=a.currentStyle||a.style,e=c[b];void 0===e&&\"function\"==aa(c.getPropertyValue)&&(e=c.getPropertyValue(b));return\"inherit\"!=e?void 0!==e?e:null:(a=S(a))?Ma(a,b):null}\nfunction U(a,b,c){function e(h){var n=V(h);return 0\u003Cn.height&&0\u003Cn.width?!0:P(h,\"PATH\")&&(0\u003Cn.height||0\u003Cn.width)?(h=T(h,\"stroke-width\"),!!h&&0\u003CparseInt(h,10)):\"hidden\"!=T(h,\"overflow\")&&ea(h.childNodes,function(D){return 3==D.nodeType||P(D)&&e(D)})}function d(h){return Na(h)==W&&fa(h.childNodes,function(n){return!P(n)||d(n)||!e(n)})}if(!P(a))throw Error(\"Argument to isShown must be of type Element\");if(P(a,\"BODY\"))return!0;if(P(a,\"OPTION\")||P(a,\"OPTGROUP\"))return a=Ja(a,function(h){return P(h,\"SELECT\")}),\n!!a&&U(a,!0,c);var f=Oa(a);if(f)return!!f.image&&0\u003Cf.rect.width&&0\u003Cf.rect.height&&U(f.image,b,c);if(P(a,\"INPUT\")&&\"hidden\"==a.type.toLowerCase()||P(a,\"NOSCRIPT\"))return!1;f=T(a,\"visibility\");return\"collapse\"!=f&&\"hidden\"!=f&&c(a)&&(b||0!=Pa(a))&&e(a)?!d(a):!1}var W=\"hidden\";\nfunction Na(a){function b(k){function l(ba){if(ba==h)return!0;var pa=T(ba,\"display\");return 0==pa.lastIndexOf(\"inline\",0)||\"contents\"==pa||\"absolute\"==qa&&\"static\"==T(ba,\"position\")?!1:!0}var qa=T(k,\"position\");if(\"fixed\"==qa)return ra=!0,k==h?null:h;for(k=S(k);k&&!l(k);)k=S(k);return k}function c(k){var l=k;if(\"visible\"==D)if(k==h&&n)l=n;else if(k==n)return{x:\"visible\",y:\"visible\"};l={x:T(l,\"overflow-x\"),y:T(l,\"overflow-y\")};k==h&&(l.x=\"visible\"==l.x?\"auto\":l.x,l.y=\"visible\"==l.y?\"auto\":l.y);return l}\nfunction e(k){if(k==h){var l=(new Ka(f)).a;k=l.scrollingElement?l.scrollingElement:za||\"CSS1Compat\"!=l.compatMode?l.body||l.documentElement:l.documentElement;l=l.parentWindow||l.defaultView;k=C&&Ba(\"10\")&&l.pageYOffset!=k.scrollTop?new L(k.scrollLeft,k.scrollTop):new L(l.pageXOffset||k.scrollLeft,l.pageYOffset||k.scrollTop)}else k=new L(k.scrollLeft,k.scrollTop);return k}var d=Qa(a),f=N(a),h=f.documentElement,n=f.body,D=T(h,\"overflow\"),ra;for(a=b(a);a;a=b(a)){var q=c(a);if(\"visible\"!=q.x||\"visible\"!=\nq.y){var t=V(a);if(0==t.width||0==t.height)return W;var z=d.a\u003Ct.a,O=d.b\u003Ct.b;if(z&&\"hidden\"==q.x||O&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||O&&\"visible\"!=q.y){z=e(a);O=d.b\u003Ct.b-z.y;if(d.a\u003Ct.a-z.x&&\"visible\"!=q.x||O&&\"visible\"!=q.x)return W;d=Na(a);return d==W?W:\"scroll\"}z=d.c>=t.a+t.width;t=d.f>=t.b+t.height;if(z&&\"hidden\"==q.x||t&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||t&&\"visible\"!=q.y){if(ra&&(q=e(a),d.c>=h.scrollWidth-q.x||d.a>=h.scrollHeight-q.y))return W;d=Na(a);return d==W?W:\"scroll\"}}}return\"none\"}\nfunction V(a){var b=Oa(a);if(b)return b.rect;if(P(a,\"HTML\"))return a=N(a),a=((a?a.parentWindow||a.defaultView:window)||window).document,a=\"CSS1Compat\"==a.compatMode?a.documentElement:a.body,a=new M(a.clientWidth,a.clientHeight),new R(0,0,a.width,a.height);try{var c=a.getBoundingClientRect()}catch(e){return new R(0,0,0,0)}b=new R(c.left,c.top,c.right-c.left,c.bottom-c.top);C&&a.ownerDocument.body&&(a=N(a),b.a-=a.documentElement.clientLeft+a.body.clientLeft,b.b-=a.documentElement.clientTop+a.body.clientTop);\nreturn b}\nfunction Oa(a){var b=P(a,\"MAP\");if(!b&&!P(a,\"AREA\"))return null;var c=b?a:P(a.parentNode,\"MAP\")?a.parentNode:null,e=null,d=null;if(c&&c.name){e='*[usemap=\"#'+c.name+'\"]';c=N(c);var f;if(f=\"function\"!=aa(c.querySelector)&&C&&(C?0\u003C=na(I,8):Ba(8))){f=c.querySelector;var h=typeof f;f=!(\"object\"==h&&null!=f||\"function\"==h)}if(f)throw Error(\"CSS selection is not supported\");if(!e)throw new m(32,\"No selector specified\");e=u(e);try{var n=c.querySelector(e)}catch(D){throw new m(32,\"An invalid or illegal selector was specified\");}if(e=\nn&&1==n.nodeType?n:null)d=V(e),b||\"default\"==a.shape.toLowerCase()||(a=Ra(a),b=Math.min(Math.max(a.a,0),d.width),n=Math.min(Math.max(a.b,0),d.height),d=new R(b+d.a,n+d.b,Math.min(a.width,d.width-b),Math.min(a.height,d.height-n)))}return{image:e,rect:d||new R(0,0,0,0)}}\nfunction Ra(a){var b=a.shape.toLowerCase();a=a.coords.split(\",\");if(\"rect\"==b&&4==a.length){b=a[0];var c=a[1];return new R(b,c,a[2]-b,a[3]-c)}if(\"circle\"==b&&3==a.length)return b=a[2],new R(a[0]-b,a[1]-b,2*b,2*b);if(\"poly\"==b&&2\u003Ca.length){b=a[0];c=a[1];for(var e=b,d=c,f=2;f+1\u003Ca.length;f+=2)b=Math.min(b,a[f]),e=Math.max(e,a[f]),c=Math.min(c,a[f+1]),d=Math.max(d,a[f+1]);return new R(b,c,e-b,d-c)}return new R(0,0,0,0)}function Qa(a){a=V(a);return new Q(a.b,a.a+a.width,a.b+a.height,a.a)}\nfunction Pa(a){if(Ia){if(\"relative\"==T(a,\"position\"))return 1;a=T(a,\"filter\");return(a=a.match(/^alpha\\(opacity=(\\d*)\\)/)||a.match(/^progid:DXImageTransform.Microsoft.Alpha\\(Opacity=(\\d*)\\)/))?Number(a[1])/100:1}return Sa(a)}function Sa(a){var b=1,c=T(a,\"opacity\");c&&(b=Number(c));(a=S(a))&&(b*=Sa(a));return b};function Ta(a,b){function c(e){if(P(e)&&\"none\"==T(e,\"display\"))return!1;var d;if((d=e.parentNode)&&d.shadowRoot&&void 0!==e.assignedSlot)d=e.assignedSlot?e.assignedSlot.parentNode:null;else if(e.getDestinationInsertionPoints){var f=e.getDestinationInsertionPoints();0\u003Cf.length&&(d=f[f.length-1])}if(La&&d instanceof ShadowRoot){if(d.host.shadowRoot&&d.host.shadowRoot!==d)return!1;d=d.host}return!d||9!=d.nodeType&&11!=d.nodeType?d&&P(d,\"DETAILS\")&&!d.open&&!P(e,\"SUMMARY\")?!1:!!d&&c(d):!0}return U(a,\n!!b,c)}var X=[\"_\"],Y=g;X[0]in Y||\"undefined\"==typeof Y.execScript||Y.execScript(\"var \"+X[0]);for(var Z;X.length&&(Z=X.shift());)X.length||void 0===Ta?Y[Z]&&Y[Z]!==Object.prototype[Z]?Y=Y[Z]:Y=Y[Z]={}:Y[Z]=Ta;; return this._.apply(null,arguments);}).apply({navigator:typeof window!='undefined'?window.navigator:null,document:typeof window!='undefined'?window.document:null}, arguments);}\n).apply(null, arguments);"
+}
+[1778648325.640][INFO]: Waiting for pending navigations...
+[1778648325.640][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.642][INFO]: Waiting for pending navigations...
+[1778648325.642][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.642][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript true
+[1778648325.643][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND IsElementEnabled {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.57134E714924A842D954CAAD1C56A474.e.1572"
+}
+[1778648325.644][INFO]: Waiting for pending navigations...
+[1778648325.644][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.646][INFO]: Waiting for pending navigations...
+[1778648325.646][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.646][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE IsElementEnabled true
+[1778648325.648][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ClickElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.57134E714924A842D954CAAD1C56A474.e.1572"
+}
+[1778648325.648][INFO]: Waiting for pending navigations...
+[1778648325.648][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.688][INFO]: Waiting for pending navigations...
+[1778648325.690][INFO]: Done waiting for pending navigations. Status: ok
+[1778648325.690][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ClickElement
+[1778648328.699][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[contains(@class,'XQDdHH')]"
+}
+[1778648328.700][INFO]: Waiting for pending navigations...
+[1778648328.701][INFO]: Done waiting for pending navigations. Status: ok
+[1778648328.716][INFO]: Waiting for pending navigations...
+[1778648328.716][INFO]: Done waiting for pending navigations. Status: ok
+[1778648328.716][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElements [  ]
+[1778648328.723][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND Navigate {
+   "url": "https://www.flipkart.com/"
+}
+[1778648328.723][INFO]: Waiting for pending navigations...
+[1778648328.723][INFO]: Done waiting for pending navigations. Status: ok
+[1778648329.681][INFO]: Waiting for pending navigations...
+[1778648331.598][INFO]: Done waiting for pending navigations. Status: ok
+[1778648331.599][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE Navigate
+[1778648334.622][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "css selector",
+   "value": "button._2KpZ6l._2doB4z"
+}
+[1778648334.622][INFO]: Waiting for pending navigations...
+[1778648334.623][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.631][INFO]: Waiting for pending navigations...
+[1778648334.631][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.631][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement ERROR no such element: Unable to locate element: {"method":"css selector","selector":"button._2KpZ6l._2doB4z"}
+  (Session info: chrome=148.0.7778.97)
+[1778648334.636][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1778648334.636][INFO]: Waiting for pending navigations...
+[1778648334.637][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.643][INFO]: Waiting for pending navigations...
+[1778648334.643][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.643][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.7310C640FD302880701A62DCE6E6E110.e.1696"
+}
+[1778648334.648][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.7310C640FD302880701A62DCE6E6E110.e.1696"
+   } ],
+   "script": "/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){if(a instanceof Array)return\"array\";if(a instanceof Object)return b;var c=Object.prototype.toString.call(a);if(\"[object Window]\"==c)return\"object\";if(\"[object Array]\"==c||\"number\"==typeof a.length&&\"undefined\"!=typeof a.splice&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"splice\"))return\"array\";if(\"[object Function]\"==c||\"undefined\"!=typeof a.call&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"call\"))return\"function\"}else return\"null\";else if(\"function\"==\nb&&\"undefined\"==typeof a.call)return\"object\";return b}function ca(a,b){function c(){}c.prototype=b.prototype;a.prototype=new c;a.prototype.constructor=a};var da=Array.prototype.indexOf?function(a,b){return Array.prototype.indexOf.call(a,b,void 0)}:function(a,b){if(\"string\"===typeof a)return\"string\"!==typeof b||1!=b.length?-1:a.indexOf(b,0);for(var c=0;c\u003Ca.length;c++)if(c in a&&a[c]===b)return c;return-1},ea=Array.prototype.some?function(a,b){return Array.prototype.some.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&b.call(void 0,e[d],d,a))return!0;return!1},fa=Array.prototype.every?function(a,\nb){return Array.prototype.every.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&!b.call(void 0,e[d],d,a))return!1;return!0};var ha={aliceblue:\"#f0f8ff\",antiquewhite:\"#faebd7\",aqua:\"#00ffff\",aquamarine:\"#7fffd4\",azure:\"#f0ffff\",beige:\"#f5f5dc\",bisque:\"#ffe4c4\",black:\"#000000\",blanchedalmond:\"#ffebcd\",blue:\"#0000ff\",blueviolet:\"#8a2be2\",brown:\"#a52a2a\",burlywood:\"#deb887\",cadetblue:\"#5f9ea0\",chartreuse:\"#7fff00\",chocolate:\"#d2691e\",coral:\"#ff7f50\",cornflowerblue:\"#6495ed\",cornsilk:\"#fff8dc\",crimson:\"#dc143c\",cyan:\"#00ffff\",darkblue:\"#00008b\",darkcyan:\"#008b8b\",darkgoldenrod:\"#b8860b\",darkgray:\"#a9a9a9\",darkgreen:\"#006400\",\ndarkgrey:\"#a9a9a9\",darkkhaki:\"#bdb76b\",darkmagenta:\"#8b008b\",darkolivegreen:\"#556b2f\",darkorange:\"#ff8c00\",darkorchid:\"#9932cc\",darkred:\"#8b0000\",darksalmon:\"#e9967a\",darkseagreen:\"#8fbc8f\",darkslateblue:\"#483d8b\",darkslategray:\"#2f4f4f\",darkslategrey:\"#2f4f4f\",darkturquoise:\"#00ced1\",darkviolet:\"#9400d3\",deeppink:\"#ff1493\",deepskyblue:\"#00bfff\",dimgray:\"#696969\",dimgrey:\"#696969\",dodgerblue:\"#1e90ff\",firebrick:\"#b22222\",floralwhite:\"#fffaf0\",forestgreen:\"#228b22\",fuchsia:\"#ff00ff\",gainsboro:\"#dcdcdc\",\nghostwhite:\"#f8f8ff\",gold:\"#ffd700\",goldenrod:\"#daa520\",gray:\"#808080\",green:\"#008000\",greenyellow:\"#adff2f\",grey:\"#808080\",honeydew:\"#f0fff0\",hotpink:\"#ff69b4\",indianred:\"#cd5c5c\",indigo:\"#4b0082\",ivory:\"#fffff0\",khaki:\"#f0e68c\",lavender:\"#e6e6fa\",lavenderblush:\"#fff0f5\",lawngreen:\"#7cfc00\",lemonchiffon:\"#fffacd\",lightblue:\"#add8e6\",lightcoral:\"#f08080\",lightcyan:\"#e0ffff\",lightgoldenrodyellow:\"#fafad2\",lightgray:\"#d3d3d3\",lightgreen:\"#90ee90\",lightgrey:\"#d3d3d3\",lightpink:\"#ffb6c1\",lightsalmon:\"#ffa07a\",\nlightseagreen:\"#20b2aa\",lightskyblue:\"#87cefa\",lightslategray:\"#778899\",lightslategrey:\"#778899\",lightsteelblue:\"#b0c4de\",lightyellow:\"#ffffe0\",lime:\"#00ff00\",limegreen:\"#32cd32\",linen:\"#faf0e6\",magenta:\"#ff00ff\",maroon:\"#800000\",mediumaquamarine:\"#66cdaa\",mediumblue:\"#0000cd\",mediumorchid:\"#ba55d3\",mediumpurple:\"#9370db\",mediumseagreen:\"#3cb371\",mediumslateblue:\"#7b68ee\",mediumspringgreen:\"#00fa9a\",mediumturquoise:\"#48d1cc\",mediumvioletred:\"#c71585\",midnightblue:\"#191970\",mintcream:\"#f5fffa\",mistyrose:\"#ffe4e1\",\nmoccasin:\"#ffe4b5\",navajowhite:\"#ffdead\",navy:\"#000080\",oldlace:\"#fdf5e6\",olive:\"#808000\",olivedrab:\"#6b8e23\",orange:\"#ffa500\",orangered:\"#ff4500\",orchid:\"#da70d6\",palegoldenrod:\"#eee8aa\",palegreen:\"#98fb98\",paleturquoise:\"#afeeee\",palevioletred:\"#db7093\",papayawhip:\"#ffefd5\",peachpuff:\"#ffdab9\",peru:\"#cd853f\",pink:\"#ffc0cb\",plum:\"#dda0dd\",powderblue:\"#b0e0e6\",purple:\"#800080\",red:\"#ff0000\",rosybrown:\"#bc8f8f\",royalblue:\"#4169e1\",saddlebrown:\"#8b4513\",salmon:\"#fa8072\",sandybrown:\"#f4a460\",seagreen:\"#2e8b57\",\nseashell:\"#fff5ee\",sienna:\"#a0522d\",silver:\"#c0c0c0\",skyblue:\"#87ceeb\",slateblue:\"#6a5acd\",slategray:\"#708090\",slategrey:\"#708090\",snow:\"#fffafa\",springgreen:\"#00ff7f\",steelblue:\"#4682b4\",tan:\"#d2b48c\",teal:\"#008080\",thistle:\"#d8bfd8\",tomato:\"#ff6347\",turquoise:\"#40e0d0\",violet:\"#ee82ee\",wheat:\"#f5deb3\",white:\"#ffffff\",whitesmoke:\"#f5f5f5\",yellow:\"#ffff00\",yellowgreen:\"#9acd32\"};var ia=\"backgroundColor borderTopColor borderRightColor borderBottomColor borderLeftColor color outlineColor\".split(\" \"),ja=/#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])/,ka=/^#(?:[0-9a-f]{3}){1,2}$/i,la=/^(?:rgba)?\\((\\d{1,3}),\\s?(\\d{1,3}),\\s?(\\d{1,3}),\\s?(0|1|0\\.\\d*)\\)$/i,ma=/^(?:rgb)?\\((0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2})\\)$/i;function m(a,b){this.code=a;this.a=p[a]||r;this.message=b||\"\";a=this.a.replace(/((?:^|\\s+)[a-z])/g,function(c){return c.toUpperCase().replace(/^[\\s\\xa0]+/g,\"\")});b=a.length-5;if(0>b||a.indexOf(\"Error\",b)!=b)a+=\"Error\";this.name=a;a=Error(this.message);a.name=this.name;this.stack=a.stack||\"\"}ca(m,Error);var r=\"unknown error\",p={15:\"element not selectable\",11:\"element not visible\"};p[31]=r;p[30]=r;p[24]=\"invalid cookie domain\";p[29]=\"invalid element coordinates\";p[12]=\"invalid element state\";\np[32]=\"invalid selector\";p[51]=\"invalid selector\";p[52]=\"invalid selector\";p[17]=\"javascript error\";p[405]=\"unsupported operation\";p[34]=\"move target out of bounds\";p[27]=\"no such alert\";p[7]=\"no such element\";p[8]=\"no such frame\";p[23]=\"no such window\";p[28]=\"script timeout\";p[33]=\"session not created\";p[10]=\"stale element reference\";p[21]=\"timeout\";p[25]=\"unable to set cookie\";p[26]=\"unexpected alert open\";p[13]=r;p[9]=\"unknown command\";var u=String.prototype.trim?function(a){return a.trim()}:function(a){return/^[\\s\\xa0]*([\\s\\S]*?)[\\s\\xa0]*$/.exec(a)[1]};\nfunction na(a,b){var c=0;a=u(String(a)).split(\".\");b=u(String(b)).split(\".\");for(var e=Math.max(a.length,b.length),d=0;0==c&&d\u003Ce;d++){var f=a[d]||\"\",h=b[d]||\"\";do{f=/(\\d*)(\\D*)(.*)/.exec(f)||[\"\",\"\",\"\",\"\"];h=/(\\d*)(\\D*)(.*)/.exec(h)||[\"\",\"\",\"\",\"\"];if(0==f[0].length&&0==h[0].length)break;c=v(0==f[1].length?0:parseInt(f[1],10),0==h[1].length?0:parseInt(h[1],10))||v(0==f[2].length,0==h[2].length)||v(f[2],h[2]);f=f[3];h=h[3]}while(0==c)}return c}function v(a,b){return a\u003Cb?-1:a>b?1:0};var w;a:{var oa=g.navigator;if(oa){var sa=oa.userAgent;if(sa){w=sa;break a}}w=\"\"}function x(a){return-1!=w.indexOf(a)};function y(){return x(\"Firefox\")||x(\"FxiOS\")}function A(){return(x(\"Chrome\")||x(\"CriOS\"))&&!x(\"Edge\")};function ta(a){return String(a).replace(/\\-([a-z])/g,function(b,c){return c.toUpperCase()})};function B(){return x(\"iPhone\")&&!x(\"iPod\")&&!x(\"iPad\")};function ua(a,b){var c=va;return Object.prototype.hasOwnProperty.call(c,a)?c[a]:c[a]=b(a)};var wa=x(\"Opera\"),C=x(\"Trident\")||x(\"MSIE\"),xa=x(\"Edge\"),ya=x(\"Gecko\")&&!(-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\"))&&!(x(\"Trident\")||x(\"MSIE\"))&&!x(\"Edge\"),za=-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\");function Aa(){var a=g.document;return a?a.documentMode:void 0}var E;\na:{var F=\"\",G=function(){var a=w;if(ya)return/rv:([^\\);]+)(\\)|;)/.exec(a);if(xa)return/Edge\\/([\\d\\.]+)/.exec(a);if(C)return/\\b(?:MSIE|rv)[: ]([^\\);]+)(\\)|;)/.exec(a);if(za)return/WebKit\\/(\\S+)/.exec(a);if(wa)return/(?:Version)[ \\/]?(\\S+)/.exec(a)}();G&&(F=G?G[1]:\"\");if(C){var H=Aa();if(null!=H&&H>parseFloat(F)){E=String(H);break a}}E=F}var va={};function Ba(a){return ua(a,function(){return 0\u003C=na(E,a)})}var I;I=g.document&&C?Aa():void 0;var Ca=y(),Da=B()||x(\"iPod\"),Ea=x(\"iPad\"),Fa=x(\"Android\")&&!(A()||y()||x(\"Opera\")||x(\"Silk\")),Ga=A(),Ha=x(\"Safari\")&&!(A()||x(\"Coast\")||x(\"Opera\")||x(\"Edge\")||x(\"Edg/\")||x(\"OPR\")||y()||x(\"Silk\")||x(\"Android\"))&&!(B()||x(\"iPad\")||x(\"iPod\"));function J(a){return(a=a.exec(w))?a[1]:\"\"}(function(){if(Ca)return J(/Firefox\\/([0-9.]+)/);if(C||xa||wa)return E;if(Ga)return B()||x(\"iPad\")||x(\"iPod\")?J(/CriOS\\/([0-9.]+)/):J(/Chrome\\/([0-9.]+)/);if(Ha&&!(B()||x(\"iPad\")||x(\"iPod\")))return J(/Version\\/([0-9.]+)/);if(Da||Ea){var a=/Version\\/(\\S+).*Mobile\\/(\\S+)/.exec(w);if(a)return a[1]+\".\"+a[2]}else if(Fa)return(a=J(/Android\\s+([0-9.]+)/))?a:J(/Version\\/([0-9.]+)/);return\"\"})();var K;if(K=C)K=!(9\u003C=Number(I));var Ia=K;function L(a,b){this.x=void 0!==a?a:0;this.y=void 0!==b?b:0}L.prototype.ceil=function(){this.x=Math.ceil(this.x);this.y=Math.ceil(this.y);return this};L.prototype.floor=function(){this.x=Math.floor(this.x);this.y=Math.floor(this.y);return this};L.prototype.round=function(){this.x=Math.round(this.x);this.y=Math.round(this.y);return this};function M(a,b){this.width=a;this.height=b}M.prototype.aspectRatio=function(){return this.width/this.height};M.prototype.ceil=function(){this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};M.prototype.floor=function(){this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};M.prototype.round=function(){this.width=Math.round(this.width);this.height=Math.round(this.height);return this};function N(a){return 9==a.nodeType?a:a.ownerDocument||a.document}function Ja(a,b){a&&(a=a.parentNode);for(var c=0;a;){if(b(a))return a;a=a.parentNode;c++}return null}function Ka(a){this.a=a||g.document||document};function P(a,b){b&&\"string\"!==typeof b&&(b=b.toString());return!!a&&1==a.nodeType&&(!b||a.tagName.toUpperCase()==b)};function Q(a,b,c,e){this.f=a;this.a=b;this.b=c;this.c=e}Q.prototype.ceil=function(){this.f=Math.ceil(this.f);this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.c=Math.ceil(this.c);return this};Q.prototype.floor=function(){this.f=Math.floor(this.f);this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.c=Math.floor(this.c);return this};Q.prototype.round=function(){this.f=Math.round(this.f);this.a=Math.round(this.a);this.b=Math.round(this.b);this.c=Math.round(this.c);return this};function R(a,b,c,e){this.a=a;this.b=b;this.width=c;this.height=e}R.prototype.ceil=function(){this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};R.prototype.floor=function(){this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};\nR.prototype.round=function(){this.a=Math.round(this.a);this.b=Math.round(this.b);this.width=Math.round(this.width);this.height=Math.round(this.height);return this};var La=\"function\"===typeof ShadowRoot;function S(a){for(a=a.parentNode;a&&1!=a.nodeType&&9!=a.nodeType&&11!=a.nodeType;)a=a.parentNode;return P(a)?a:null}\nfunction T(a,b){b=ta(b);if(\"float\"==b||\"cssFloat\"==b||\"styleFloat\"==b)b=Ia?\"styleFloat\":\"cssFloat\";a:{var c=b;var e=N(a);if(e.defaultView&&e.defaultView.getComputedStyle&&(e=e.defaultView.getComputedStyle(a,null))){c=e[c]||e.getPropertyValue(c)||\"\";break a}c=\"\"}a=c||Ma(a,b);if(null===a)a=null;else if(0\u003C=da(ia,b)){b:{var d=a.match(la);if(d&&(b=Number(d[1]),c=Number(d[2]),e=Number(d[3]),d=Number(d[4]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e&&0\u003C=d&&1>=d)){b=[b,c,e,d];break b}b=null}if(!b)b:{if(e=a.match(ma))if(b=\nNumber(e[1]),c=Number(e[2]),e=Number(e[3]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e){b=[b,c,e,1];break b}b=null}if(!b)b:{b=a.toLowerCase();c=ha[b.toLowerCase()];if(!c&&(c=\"#\"==b.charAt(0)?b:\"#\"+b,4==c.length&&(c=c.replace(ja,\"#$1$1$2$2$3$3\")),!ka.test(c))){b=null;break b}b=[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16),1]}a=b?\"rgba(\"+b.join(\", \")+\")\":a}return a}\nfunction Ma(a,b){var c=a.currentStyle||a.style,e=c[b];void 0===e&&\"function\"==aa(c.getPropertyValue)&&(e=c.getPropertyValue(b));return\"inherit\"!=e?void 0!==e?e:null:(a=S(a))?Ma(a,b):null}\nfunction U(a,b,c){function e(h){var n=V(h);return 0\u003Cn.height&&0\u003Cn.width?!0:P(h,\"PATH\")&&(0\u003Cn.height||0\u003Cn.width)?(h=T(h,\"stroke-width\"),!!h&&0\u003CparseInt(h,10)):\"hidden\"!=T(h,\"overflow\")&&ea(h.childNodes,function(D){return 3==D.nodeType||P(D)&&e(D)})}function d(h){return Na(h)==W&&fa(h.childNodes,function(n){return!P(n)||d(n)||!e(n)})}if(!P(a))throw Error(\"Argument to isShown must be of type Element\");if(P(a,\"BODY\"))return!0;if(P(a,\"OPTION\")||P(a,\"OPTGROUP\"))return a=Ja(a,function(h){return P(h,\"SELECT\")}),\n!!a&&U(a,!0,c);var f=Oa(a);if(f)return!!f.image&&0\u003Cf.rect.width&&0\u003Cf.rect.height&&U(f.image,b,c);if(P(a,\"INPUT\")&&\"hidden\"==a.type.toLowerCase()||P(a,\"NOSCRIPT\"))return!1;f=T(a,\"visibility\");return\"collapse\"!=f&&\"hidden\"!=f&&c(a)&&(b||0!=Pa(a))&&e(a)?!d(a):!1}var W=\"hidden\";\nfunction Na(a){function b(k){function l(ba){if(ba==h)return!0;var pa=T(ba,\"display\");return 0==pa.lastIndexOf(\"inline\",0)||\"contents\"==pa||\"absolute\"==qa&&\"static\"==T(ba,\"position\")?!1:!0}var qa=T(k,\"position\");if(\"fixed\"==qa)return ra=!0,k==h?null:h;for(k=S(k);k&&!l(k);)k=S(k);return k}function c(k){var l=k;if(\"visible\"==D)if(k==h&&n)l=n;else if(k==n)return{x:\"visible\",y:\"visible\"};l={x:T(l,\"overflow-x\"),y:T(l,\"overflow-y\")};k==h&&(l.x=\"visible\"==l.x?\"auto\":l.x,l.y=\"visible\"==l.y?\"auto\":l.y);return l}\nfunction e(k){if(k==h){var l=(new Ka(f)).a;k=l.scrollingElement?l.scrollingElement:za||\"CSS1Compat\"!=l.compatMode?l.body||l.documentElement:l.documentElement;l=l.parentWindow||l.defaultView;k=C&&Ba(\"10\")&&l.pageYOffset!=k.scrollTop?new L(k.scrollLeft,k.scrollTop):new L(l.pageXOffset||k.scrollLeft,l.pageYOffset||k.scrollTop)}else k=new L(k.scrollLeft,k.scrollTop);return k}var d=Qa(a),f=N(a),h=f.documentElement,n=f.body,D=T(h,\"overflow\"),ra;for(a=b(a);a;a=b(a)){var q=c(a);if(\"visible\"!=q.x||\"visible\"!=\nq.y){var t=V(a);if(0==t.width||0==t.height)return W;var z=d.a\u003Ct.a,O=d.b\u003Ct.b;if(z&&\"hidden\"==q.x||O&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||O&&\"visible\"!=q.y){z=e(a);O=d.b\u003Ct.b-z.y;if(d.a\u003Ct.a-z.x&&\"visible\"!=q.x||O&&\"visible\"!=q.x)return W;d=Na(a);return d==W?W:\"scroll\"}z=d.c>=t.a+t.width;t=d.f>=t.b+t.height;if(z&&\"hidden\"==q.x||t&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||t&&\"visible\"!=q.y){if(ra&&(q=e(a),d.c>=h.scrollWidth-q.x||d.a>=h.scrollHeight-q.y))return W;d=Na(a);return d==W?W:\"scroll\"}}}return\"none\"}\nfunction V(a){var b=Oa(a);if(b)return b.rect;if(P(a,\"HTML\"))return a=N(a),a=((a?a.parentWindow||a.defaultView:window)||window).document,a=\"CSS1Compat\"==a.compatMode?a.documentElement:a.body,a=new M(a.clientWidth,a.clientHeight),new R(0,0,a.width,a.height);try{var c=a.getBoundingClientRect()}catch(e){return new R(0,0,0,0)}b=new R(c.left,c.top,c.right-c.left,c.bottom-c.top);C&&a.ownerDocument.body&&(a=N(a),b.a-=a.documentElement.clientLeft+a.body.clientLeft,b.b-=a.documentElement.clientTop+a.body.clientTop);\nreturn b}\nfunction Oa(a){var b=P(a,\"MAP\");if(!b&&!P(a,\"AREA\"))return null;var c=b?a:P(a.parentNode,\"MAP\")?a.parentNode:null,e=null,d=null;if(c&&c.name){e='*[usemap=\"#'+c.name+'\"]';c=N(c);var f;if(f=\"function\"!=aa(c.querySelector)&&C&&(C?0\u003C=na(I,8):Ba(8))){f=c.querySelector;var h=typeof f;f=!(\"object\"==h&&null!=f||\"function\"==h)}if(f)throw Error(\"CSS selection is not supported\");if(!e)throw new m(32,\"No selector specified\");e=u(e);try{var n=c.querySelector(e)}catch(D){throw new m(32,\"An invalid or illegal selector was specified\");}if(e=\nn&&1==n.nodeType?n:null)d=V(e),b||\"default\"==a.shape.toLowerCase()||(a=Ra(a),b=Math.min(Math.max(a.a,0),d.width),n=Math.min(Math.max(a.b,0),d.height),d=new R(b+d.a,n+d.b,Math.min(a.width,d.width-b),Math.min(a.height,d.height-n)))}return{image:e,rect:d||new R(0,0,0,0)}}\nfunction Ra(a){var b=a.shape.toLowerCase();a=a.coords.split(\",\");if(\"rect\"==b&&4==a.length){b=a[0];var c=a[1];return new R(b,c,a[2]-b,a[3]-c)}if(\"circle\"==b&&3==a.length)return b=a[2],new R(a[0]-b,a[1]-b,2*b,2*b);if(\"poly\"==b&&2\u003Ca.length){b=a[0];c=a[1];for(var e=b,d=c,f=2;f+1\u003Ca.length;f+=2)b=Math.min(b,a[f]),e=Math.max(e,a[f]),c=Math.min(c,a[f+1]),d=Math.max(d,a[f+1]);return new R(b,c,e-b,d-c)}return new R(0,0,0,0)}function Qa(a){a=V(a);return new Q(a.b,a.a+a.width,a.b+a.height,a.a)}\nfunction Pa(a){if(Ia){if(\"relative\"==T(a,\"position\"))return 1;a=T(a,\"filter\");return(a=a.match(/^alpha\\(opacity=(\\d*)\\)/)||a.match(/^progid:DXImageTransform.Microsoft.Alpha\\(Opacity=(\\d*)\\)/))?Number(a[1])/100:1}return Sa(a)}function Sa(a){var b=1,c=T(a,\"opacity\");c&&(b=Number(c));(a=S(a))&&(b*=Sa(a));return b};function Ta(a,b){function c(e){if(P(e)&&\"none\"==T(e,\"display\"))return!1;var d;if((d=e.parentNode)&&d.shadowRoot&&void 0!==e.assignedSlot)d=e.assignedSlot?e.assignedSlot.parentNode:null;else if(e.getDestinationInsertionPoints){var f=e.getDestinationInsertionPoints();0\u003Cf.length&&(d=f[f.length-1])}if(La&&d instanceof ShadowRoot){if(d.host.shadowRoot&&d.host.shadowRoot!==d)return!1;d=d.host}return!d||9!=d.nodeType&&11!=d.nodeType?d&&P(d,\"DETAILS\")&&!d.open&&!P(e,\"SUMMARY\")?!1:!!d&&c(d):!0}return U(a,\n!!b,c)}var X=[\"_\"],Y=g;X[0]in Y||\"undefined\"==typeof Y.execScript||Y.execScript(\"var \"+X[0]);for(var Z;X.length&&(Z=X.shift());)X.length||void 0===Ta?Y[Z]&&Y[Z]!==Object.prototype[Z]?Y=Y[Z]:Y=Y[Z]={}:Y[Z]=Ta;; return this._.apply(null,arguments);}).apply({navigator:typeof window!='undefined'?window.navigator:null,document:typeof window!='undefined'?window.document:null}, arguments);}\n).apply(null, arguments);"
+}
+[1778648334.648][INFO]: Waiting for pending navigations...
+[1778648334.649][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.653][INFO]: Waiting for pending navigations...
+[1778648334.654][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.654][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript true
+[1778648334.656][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ClearElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.7310C640FD302880701A62DCE6E6E110.e.1696"
+}
+[1778648334.656][INFO]: Waiting for pending navigations...
+[1778648334.657][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.674][INFO]: Waiting for pending navigations...
+[1778648334.674][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.674][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ClearElement
+[1778648334.676][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND TypeElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.7310C640FD302880701A62DCE6E6E110.e.1696",
+   "text": "iPhone",
+   "value": [ "i", "P", "h", "o", "n", "e" ]
+}
+[1778648334.676][INFO]: Waiting for pending navigations...
+[1778648334.677][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.706][INFO]: Waiting for pending navigations...
+[1778648334.708][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.708][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE TypeElement
+[1778648334.710][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND TypeElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.7310C640FD302880701A62DCE6E6E110.e.1696",
+   "text": "",
+   "value": [ "" ]
+}
+[1778648334.710][INFO]: Waiting for pending navigations...
+[1778648334.711][INFO]: Done waiting for pending navigations. Status: ok
+[1778648334.725][INFO]: Waiting for pending navigations...
+[1778648337.593][INFO]: Done waiting for pending navigations. Status: ok
+[1778648337.594][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE TypeElement
+[1778648340.608][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[contains(text(),'20% or more')] | //label[contains(text(),'20%')]/parent::*"
+}
+[1778648340.609][INFO]: Waiting for pending navigations...
+[1778648340.610][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.623][INFO]: Waiting for pending navigations...
+[1778648340.624][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.624][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.1969"
+}
+[1778648340.629][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.1969"
+   } ],
+   "script": "/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){if(a instanceof Array)return\"array\";if(a instanceof Object)return b;var c=Object.prototype.toString.call(a);if(\"[object Window]\"==c)return\"object\";if(\"[object Array]\"==c||\"number\"==typeof a.length&&\"undefined\"!=typeof a.splice&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"splice\"))return\"array\";if(\"[object Function]\"==c||\"undefined\"!=typeof a.call&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"call\"))return\"function\"}else return\"null\";else if(\"function\"==\nb&&\"undefined\"==typeof a.call)return\"object\";return b}function ca(a,b){function c(){}c.prototype=b.prototype;a.prototype=new c;a.prototype.constructor=a};var da=Array.prototype.indexOf?function(a,b){return Array.prototype.indexOf.call(a,b,void 0)}:function(a,b){if(\"string\"===typeof a)return\"string\"!==typeof b||1!=b.length?-1:a.indexOf(b,0);for(var c=0;c\u003Ca.length;c++)if(c in a&&a[c]===b)return c;return-1},ea=Array.prototype.some?function(a,b){return Array.prototype.some.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&b.call(void 0,e[d],d,a))return!0;return!1},fa=Array.prototype.every?function(a,\nb){return Array.prototype.every.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&!b.call(void 0,e[d],d,a))return!1;return!0};var ha={aliceblue:\"#f0f8ff\",antiquewhite:\"#faebd7\",aqua:\"#00ffff\",aquamarine:\"#7fffd4\",azure:\"#f0ffff\",beige:\"#f5f5dc\",bisque:\"#ffe4c4\",black:\"#000000\",blanchedalmond:\"#ffebcd\",blue:\"#0000ff\",blueviolet:\"#8a2be2\",brown:\"#a52a2a\",burlywood:\"#deb887\",cadetblue:\"#5f9ea0\",chartreuse:\"#7fff00\",chocolate:\"#d2691e\",coral:\"#ff7f50\",cornflowerblue:\"#6495ed\",cornsilk:\"#fff8dc\",crimson:\"#dc143c\",cyan:\"#00ffff\",darkblue:\"#00008b\",darkcyan:\"#008b8b\",darkgoldenrod:\"#b8860b\",darkgray:\"#a9a9a9\",darkgreen:\"#006400\",\ndarkgrey:\"#a9a9a9\",darkkhaki:\"#bdb76b\",darkmagenta:\"#8b008b\",darkolivegreen:\"#556b2f\",darkorange:\"#ff8c00\",darkorchid:\"#9932cc\",darkred:\"#8b0000\",darksalmon:\"#e9967a\",darkseagreen:\"#8fbc8f\",darkslateblue:\"#483d8b\",darkslategray:\"#2f4f4f\",darkslategrey:\"#2f4f4f\",darkturquoise:\"#00ced1\",darkviolet:\"#9400d3\",deeppink:\"#ff1493\",deepskyblue:\"#00bfff\",dimgray:\"#696969\",dimgrey:\"#696969\",dodgerblue:\"#1e90ff\",firebrick:\"#b22222\",floralwhite:\"#fffaf0\",forestgreen:\"#228b22\",fuchsia:\"#ff00ff\",gainsboro:\"#dcdcdc\",\nghostwhite:\"#f8f8ff\",gold:\"#ffd700\",goldenrod:\"#daa520\",gray:\"#808080\",green:\"#008000\",greenyellow:\"#adff2f\",grey:\"#808080\",honeydew:\"#f0fff0\",hotpink:\"#ff69b4\",indianred:\"#cd5c5c\",indigo:\"#4b0082\",ivory:\"#fffff0\",khaki:\"#f0e68c\",lavender:\"#e6e6fa\",lavenderblush:\"#fff0f5\",lawngreen:\"#7cfc00\",lemonchiffon:\"#fffacd\",lightblue:\"#add8e6\",lightcoral:\"#f08080\",lightcyan:\"#e0ffff\",lightgoldenrodyellow:\"#fafad2\",lightgray:\"#d3d3d3\",lightgreen:\"#90ee90\",lightgrey:\"#d3d3d3\",lightpink:\"#ffb6c1\",lightsalmon:\"#ffa07a\",\nlightseagreen:\"#20b2aa\",lightskyblue:\"#87cefa\",lightslategray:\"#778899\",lightslategrey:\"#778899\",lightsteelblue:\"#b0c4de\",lightyellow:\"#ffffe0\",lime:\"#00ff00\",limegreen:\"#32cd32\",linen:\"#faf0e6\",magenta:\"#ff00ff\",maroon:\"#800000\",mediumaquamarine:\"#66cdaa\",mediumblue:\"#0000cd\",mediumorchid:\"#ba55d3\",mediumpurple:\"#9370db\",mediumseagreen:\"#3cb371\",mediumslateblue:\"#7b68ee\",mediumspringgreen:\"#00fa9a\",mediumturquoise:\"#48d1cc\",mediumvioletred:\"#c71585\",midnightblue:\"#191970\",mintcream:\"#f5fffa\",mistyrose:\"#ffe4e1\",\nmoccasin:\"#ffe4b5\",navajowhite:\"#ffdead\",navy:\"#000080\",oldlace:\"#fdf5e6\",olive:\"#808000\",olivedrab:\"#6b8e23\",orange:\"#ffa500\",orangered:\"#ff4500\",orchid:\"#da70d6\",palegoldenrod:\"#eee8aa\",palegreen:\"#98fb98\",paleturquoise:\"#afeeee\",palevioletred:\"#db7093\",papayawhip:\"#ffefd5\",peachpuff:\"#ffdab9\",peru:\"#cd853f\",pink:\"#ffc0cb\",plum:\"#dda0dd\",powderblue:\"#b0e0e6\",purple:\"#800080\",red:\"#ff0000\",rosybrown:\"#bc8f8f\",royalblue:\"#4169e1\",saddlebrown:\"#8b4513\",salmon:\"#fa8072\",sandybrown:\"#f4a460\",seagreen:\"#2e8b57\",\nseashell:\"#fff5ee\",sienna:\"#a0522d\",silver:\"#c0c0c0\",skyblue:\"#87ceeb\",slateblue:\"#6a5acd\",slategray:\"#708090\",slategrey:\"#708090\",snow:\"#fffafa\",springgreen:\"#00ff7f\",steelblue:\"#4682b4\",tan:\"#d2b48c\",teal:\"#008080\",thistle:\"#d8bfd8\",tomato:\"#ff6347\",turquoise:\"#40e0d0\",violet:\"#ee82ee\",wheat:\"#f5deb3\",white:\"#ffffff\",whitesmoke:\"#f5f5f5\",yellow:\"#ffff00\",yellowgreen:\"#9acd32\"};var ia=\"backgroundColor borderTopColor borderRightColor borderBottomColor borderLeftColor color outlineColor\".split(\" \"),ja=/#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])/,ka=/^#(?:[0-9a-f]{3}){1,2}$/i,la=/^(?:rgba)?\\((\\d{1,3}),\\s?(\\d{1,3}),\\s?(\\d{1,3}),\\s?(0|1|0\\.\\d*)\\)$/i,ma=/^(?:rgb)?\\((0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2})\\)$/i;function m(a,b){this.code=a;this.a=p[a]||r;this.message=b||\"\";a=this.a.replace(/((?:^|\\s+)[a-z])/g,function(c){return c.toUpperCase().replace(/^[\\s\\xa0]+/g,\"\")});b=a.length-5;if(0>b||a.indexOf(\"Error\",b)!=b)a+=\"Error\";this.name=a;a=Error(this.message);a.name=this.name;this.stack=a.stack||\"\"}ca(m,Error);var r=\"unknown error\",p={15:\"element not selectable\",11:\"element not visible\"};p[31]=r;p[30]=r;p[24]=\"invalid cookie domain\";p[29]=\"invalid element coordinates\";p[12]=\"invalid element state\";\np[32]=\"invalid selector\";p[51]=\"invalid selector\";p[52]=\"invalid selector\";p[17]=\"javascript error\";p[405]=\"unsupported operation\";p[34]=\"move target out of bounds\";p[27]=\"no such alert\";p[7]=\"no such element\";p[8]=\"no such frame\";p[23]=\"no such window\";p[28]=\"script timeout\";p[33]=\"session not created\";p[10]=\"stale element reference\";p[21]=\"timeout\";p[25]=\"unable to set cookie\";p[26]=\"unexpected alert open\";p[13]=r;p[9]=\"unknown command\";var u=String.prototype.trim?function(a){return a.trim()}:function(a){return/^[\\s\\xa0]*([\\s\\S]*?)[\\s\\xa0]*$/.exec(a)[1]};\nfunction na(a,b){var c=0;a=u(String(a)).split(\".\");b=u(String(b)).split(\".\");for(var e=Math.max(a.length,b.length),d=0;0==c&&d\u003Ce;d++){var f=a[d]||\"\",h=b[d]||\"\";do{f=/(\\d*)(\\D*)(.*)/.exec(f)||[\"\",\"\",\"\",\"\"];h=/(\\d*)(\\D*)(.*)/.exec(h)||[\"\",\"\",\"\",\"\"];if(0==f[0].length&&0==h[0].length)break;c=v(0==f[1].length?0:parseInt(f[1],10),0==h[1].length?0:parseInt(h[1],10))||v(0==f[2].length,0==h[2].length)||v(f[2],h[2]);f=f[3];h=h[3]}while(0==c)}return c}function v(a,b){return a\u003Cb?-1:a>b?1:0};var w;a:{var oa=g.navigator;if(oa){var sa=oa.userAgent;if(sa){w=sa;break a}}w=\"\"}function x(a){return-1!=w.indexOf(a)};function y(){return x(\"Firefox\")||x(\"FxiOS\")}function A(){return(x(\"Chrome\")||x(\"CriOS\"))&&!x(\"Edge\")};function ta(a){return String(a).replace(/\\-([a-z])/g,function(b,c){return c.toUpperCase()})};function B(){return x(\"iPhone\")&&!x(\"iPod\")&&!x(\"iPad\")};function ua(a,b){var c=va;return Object.prototype.hasOwnProperty.call(c,a)?c[a]:c[a]=b(a)};var wa=x(\"Opera\"),C=x(\"Trident\")||x(\"MSIE\"),xa=x(\"Edge\"),ya=x(\"Gecko\")&&!(-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\"))&&!(x(\"Trident\")||x(\"MSIE\"))&&!x(\"Edge\"),za=-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\");function Aa(){var a=g.document;return a?a.documentMode:void 0}var E;\na:{var F=\"\",G=function(){var a=w;if(ya)return/rv:([^\\);]+)(\\)|;)/.exec(a);if(xa)return/Edge\\/([\\d\\.]+)/.exec(a);if(C)return/\\b(?:MSIE|rv)[: ]([^\\);]+)(\\)|;)/.exec(a);if(za)return/WebKit\\/(\\S+)/.exec(a);if(wa)return/(?:Version)[ \\/]?(\\S+)/.exec(a)}();G&&(F=G?G[1]:\"\");if(C){var H=Aa();if(null!=H&&H>parseFloat(F)){E=String(H);break a}}E=F}var va={};function Ba(a){return ua(a,function(){return 0\u003C=na(E,a)})}var I;I=g.document&&C?Aa():void 0;var Ca=y(),Da=B()||x(\"iPod\"),Ea=x(\"iPad\"),Fa=x(\"Android\")&&!(A()||y()||x(\"Opera\")||x(\"Silk\")),Ga=A(),Ha=x(\"Safari\")&&!(A()||x(\"Coast\")||x(\"Opera\")||x(\"Edge\")||x(\"Edg/\")||x(\"OPR\")||y()||x(\"Silk\")||x(\"Android\"))&&!(B()||x(\"iPad\")||x(\"iPod\"));function J(a){return(a=a.exec(w))?a[1]:\"\"}(function(){if(Ca)return J(/Firefox\\/([0-9.]+)/);if(C||xa||wa)return E;if(Ga)return B()||x(\"iPad\")||x(\"iPod\")?J(/CriOS\\/([0-9.]+)/):J(/Chrome\\/([0-9.]+)/);if(Ha&&!(B()||x(\"iPad\")||x(\"iPod\")))return J(/Version\\/([0-9.]+)/);if(Da||Ea){var a=/Version\\/(\\S+).*Mobile\\/(\\S+)/.exec(w);if(a)return a[1]+\".\"+a[2]}else if(Fa)return(a=J(/Android\\s+([0-9.]+)/))?a:J(/Version\\/([0-9.]+)/);return\"\"})();var K;if(K=C)K=!(9\u003C=Number(I));var Ia=K;function L(a,b){this.x=void 0!==a?a:0;this.y=void 0!==b?b:0}L.prototype.ceil=function(){this.x=Math.ceil(this.x);this.y=Math.ceil(this.y);return this};L.prototype.floor=function(){this.x=Math.floor(this.x);this.y=Math.floor(this.y);return this};L.prototype.round=function(){this.x=Math.round(this.x);this.y=Math.round(this.y);return this};function M(a,b){this.width=a;this.height=b}M.prototype.aspectRatio=function(){return this.width/this.height};M.prototype.ceil=function(){this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};M.prototype.floor=function(){this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};M.prototype.round=function(){this.width=Math.round(this.width);this.height=Math.round(this.height);return this};function N(a){return 9==a.nodeType?a:a.ownerDocument||a.document}function Ja(a,b){a&&(a=a.parentNode);for(var c=0;a;){if(b(a))return a;a=a.parentNode;c++}return null}function Ka(a){this.a=a||g.document||document};function P(a,b){b&&\"string\"!==typeof b&&(b=b.toString());return!!a&&1==a.nodeType&&(!b||a.tagName.toUpperCase()==b)};function Q(a,b,c,e){this.f=a;this.a=b;this.b=c;this.c=e}Q.prototype.ceil=function(){this.f=Math.ceil(this.f);this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.c=Math.ceil(this.c);return this};Q.prototype.floor=function(){this.f=Math.floor(this.f);this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.c=Math.floor(this.c);return this};Q.prototype.round=function(){this.f=Math.round(this.f);this.a=Math.round(this.a);this.b=Math.round(this.b);this.c=Math.round(this.c);return this};function R(a,b,c,e){this.a=a;this.b=b;this.width=c;this.height=e}R.prototype.ceil=function(){this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};R.prototype.floor=function(){this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};\nR.prototype.round=function(){this.a=Math.round(this.a);this.b=Math.round(this.b);this.width=Math.round(this.width);this.height=Math.round(this.height);return this};var La=\"function\"===typeof ShadowRoot;function S(a){for(a=a.parentNode;a&&1!=a.nodeType&&9!=a.nodeType&&11!=a.nodeType;)a=a.parentNode;return P(a)?a:null}\nfunction T(a,b){b=ta(b);if(\"float\"==b||\"cssFloat\"==b||\"styleFloat\"==b)b=Ia?\"styleFloat\":\"cssFloat\";a:{var c=b;var e=N(a);if(e.defaultView&&e.defaultView.getComputedStyle&&(e=e.defaultView.getComputedStyle(a,null))){c=e[c]||e.getPropertyValue(c)||\"\";break a}c=\"\"}a=c||Ma(a,b);if(null===a)a=null;else if(0\u003C=da(ia,b)){b:{var d=a.match(la);if(d&&(b=Number(d[1]),c=Number(d[2]),e=Number(d[3]),d=Number(d[4]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e&&0\u003C=d&&1>=d)){b=[b,c,e,d];break b}b=null}if(!b)b:{if(e=a.match(ma))if(b=\nNumber(e[1]),c=Number(e[2]),e=Number(e[3]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e){b=[b,c,e,1];break b}b=null}if(!b)b:{b=a.toLowerCase();c=ha[b.toLowerCase()];if(!c&&(c=\"#\"==b.charAt(0)?b:\"#\"+b,4==c.length&&(c=c.replace(ja,\"#$1$1$2$2$3$3\")),!ka.test(c))){b=null;break b}b=[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16),1]}a=b?\"rgba(\"+b.join(\", \")+\")\":a}return a}\nfunction Ma(a,b){var c=a.currentStyle||a.style,e=c[b];void 0===e&&\"function\"==aa(c.getPropertyValue)&&(e=c.getPropertyValue(b));return\"inherit\"!=e?void 0!==e?e:null:(a=S(a))?Ma(a,b):null}\nfunction U(a,b,c){function e(h){var n=V(h);return 0\u003Cn.height&&0\u003Cn.width?!0:P(h,\"PATH\")&&(0\u003Cn.height||0\u003Cn.width)?(h=T(h,\"stroke-width\"),!!h&&0\u003CparseInt(h,10)):\"hidden\"!=T(h,\"overflow\")&&ea(h.childNodes,function(D){return 3==D.nodeType||P(D)&&e(D)})}function d(h){return Na(h)==W&&fa(h.childNodes,function(n){return!P(n)||d(n)||!e(n)})}if(!P(a))throw Error(\"Argument to isShown must be of type Element\");if(P(a,\"BODY\"))return!0;if(P(a,\"OPTION\")||P(a,\"OPTGROUP\"))return a=Ja(a,function(h){return P(h,\"SELECT\")}),\n!!a&&U(a,!0,c);var f=Oa(a);if(f)return!!f.image&&0\u003Cf.rect.width&&0\u003Cf.rect.height&&U(f.image,b,c);if(P(a,\"INPUT\")&&\"hidden\"==a.type.toLowerCase()||P(a,\"NOSCRIPT\"))return!1;f=T(a,\"visibility\");return\"collapse\"!=f&&\"hidden\"!=f&&c(a)&&(b||0!=Pa(a))&&e(a)?!d(a):!1}var W=\"hidden\";\nfunction Na(a){function b(k){function l(ba){if(ba==h)return!0;var pa=T(ba,\"display\");return 0==pa.lastIndexOf(\"inline\",0)||\"contents\"==pa||\"absolute\"==qa&&\"static\"==T(ba,\"position\")?!1:!0}var qa=T(k,\"position\");if(\"fixed\"==qa)return ra=!0,k==h?null:h;for(k=S(k);k&&!l(k);)k=S(k);return k}function c(k){var l=k;if(\"visible\"==D)if(k==h&&n)l=n;else if(k==n)return{x:\"visible\",y:\"visible\"};l={x:T(l,\"overflow-x\"),y:T(l,\"overflow-y\")};k==h&&(l.x=\"visible\"==l.x?\"auto\":l.x,l.y=\"visible\"==l.y?\"auto\":l.y);return l}\nfunction e(k){if(k==h){var l=(new Ka(f)).a;k=l.scrollingElement?l.scrollingElement:za||\"CSS1Compat\"!=l.compatMode?l.body||l.documentElement:l.documentElement;l=l.parentWindow||l.defaultView;k=C&&Ba(\"10\")&&l.pageYOffset!=k.scrollTop?new L(k.scrollLeft,k.scrollTop):new L(l.pageXOffset||k.scrollLeft,l.pageYOffset||k.scrollTop)}else k=new L(k.scrollLeft,k.scrollTop);return k}var d=Qa(a),f=N(a),h=f.documentElement,n=f.body,D=T(h,\"overflow\"),ra;for(a=b(a);a;a=b(a)){var q=c(a);if(\"visible\"!=q.x||\"visible\"!=\nq.y){var t=V(a);if(0==t.width||0==t.height)return W;var z=d.a\u003Ct.a,O=d.b\u003Ct.b;if(z&&\"hidden\"==q.x||O&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||O&&\"visible\"!=q.y){z=e(a);O=d.b\u003Ct.b-z.y;if(d.a\u003Ct.a-z.x&&\"visible\"!=q.x||O&&\"visible\"!=q.x)return W;d=Na(a);return d==W?W:\"scroll\"}z=d.c>=t.a+t.width;t=d.f>=t.b+t.height;if(z&&\"hidden\"==q.x||t&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||t&&\"visible\"!=q.y){if(ra&&(q=e(a),d.c>=h.scrollWidth-q.x||d.a>=h.scrollHeight-q.y))return W;d=Na(a);return d==W?W:\"scroll\"}}}return\"none\"}\nfunction V(a){var b=Oa(a);if(b)return b.rect;if(P(a,\"HTML\"))return a=N(a),a=((a?a.parentWindow||a.defaultView:window)||window).document,a=\"CSS1Compat\"==a.compatMode?a.documentElement:a.body,a=new M(a.clientWidth,a.clientHeight),new R(0,0,a.width,a.height);try{var c=a.getBoundingClientRect()}catch(e){return new R(0,0,0,0)}b=new R(c.left,c.top,c.right-c.left,c.bottom-c.top);C&&a.ownerDocument.body&&(a=N(a),b.a-=a.documentElement.clientLeft+a.body.clientLeft,b.b-=a.documentElement.clientTop+a.body.clientTop);\nreturn b}\nfunction Oa(a){var b=P(a,\"MAP\");if(!b&&!P(a,\"AREA\"))return null;var c=b?a:P(a.parentNode,\"MAP\")?a.parentNode:null,e=null,d=null;if(c&&c.name){e='*[usemap=\"#'+c.name+'\"]';c=N(c);var f;if(f=\"function\"!=aa(c.querySelector)&&C&&(C?0\u003C=na(I,8):Ba(8))){f=c.querySelector;var h=typeof f;f=!(\"object\"==h&&null!=f||\"function\"==h)}if(f)throw Error(\"CSS selection is not supported\");if(!e)throw new m(32,\"No selector specified\");e=u(e);try{var n=c.querySelector(e)}catch(D){throw new m(32,\"An invalid or illegal selector was specified\");}if(e=\nn&&1==n.nodeType?n:null)d=V(e),b||\"default\"==a.shape.toLowerCase()||(a=Ra(a),b=Math.min(Math.max(a.a,0),d.width),n=Math.min(Math.max(a.b,0),d.height),d=new R(b+d.a,n+d.b,Math.min(a.width,d.width-b),Math.min(a.height,d.height-n)))}return{image:e,rect:d||new R(0,0,0,0)}}\nfunction Ra(a){var b=a.shape.toLowerCase();a=a.coords.split(\",\");if(\"rect\"==b&&4==a.length){b=a[0];var c=a[1];return new R(b,c,a[2]-b,a[3]-c)}if(\"circle\"==b&&3==a.length)return b=a[2],new R(a[0]-b,a[1]-b,2*b,2*b);if(\"poly\"==b&&2\u003Ca.length){b=a[0];c=a[1];for(var e=b,d=c,f=2;f+1\u003Ca.length;f+=2)b=Math.min(b,a[f]),e=Math.max(e,a[f]),c=Math.min(c,a[f+1]),d=Math.max(d,a[f+1]);return new R(b,c,e-b,d-c)}return new R(0,0,0,0)}function Qa(a){a=V(a);return new Q(a.b,a.a+a.width,a.b+a.height,a.a)}\nfunction Pa(a){if(Ia){if(\"relative\"==T(a,\"position\"))return 1;a=T(a,\"filter\");return(a=a.match(/^alpha\\(opacity=(\\d*)\\)/)||a.match(/^progid:DXImageTransform.Microsoft.Alpha\\(Opacity=(\\d*)\\)/))?Number(a[1])/100:1}return Sa(a)}function Sa(a){var b=1,c=T(a,\"opacity\");c&&(b=Number(c));(a=S(a))&&(b*=Sa(a));return b};function Ta(a,b){function c(e){if(P(e)&&\"none\"==T(e,\"display\"))return!1;var d;if((d=e.parentNode)&&d.shadowRoot&&void 0!==e.assignedSlot)d=e.assignedSlot?e.assignedSlot.parentNode:null;else if(e.getDestinationInsertionPoints){var f=e.getDestinationInsertionPoints();0\u003Cf.length&&(d=f[f.length-1])}if(La&&d instanceof ShadowRoot){if(d.host.shadowRoot&&d.host.shadowRoot!==d)return!1;d=d.host}return!d||9!=d.nodeType&&11!=d.nodeType?d&&P(d,\"DETAILS\")&&!d.open&&!P(e,\"SUMMARY\")?!1:!!d&&c(d):!0}return U(a,\n!!b,c)}var X=[\"_\"],Y=g;X[0]in Y||\"undefined\"==typeof Y.execScript||Y.execScript(\"var \"+X[0]);for(var Z;X.length&&(Z=X.shift());)X.length||void 0===Ta?Y[Z]&&Y[Z]!==Object.prototype[Z]?Y=Y[Z]:Y=Y[Z]={}:Y[Z]=Ta;; return this._.apply(null,arguments);}).apply({navigator:typeof window!='undefined'?window.navigator:null,document:typeof window!='undefined'?window.document:null}, arguments);}\n).apply(null, arguments);"
+}
+[1778648340.629][INFO]: Waiting for pending navigations...
+[1778648340.629][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.634][INFO]: Waiting for pending navigations...
+[1778648340.634][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.634][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript true
+[1778648340.637][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND IsElementEnabled {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.1969"
+}
+[1778648340.637][INFO]: Waiting for pending navigations...
+[1778648340.638][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.642][INFO]: Waiting for pending navigations...
+[1778648340.642][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.642][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE IsElementEnabled true
+[1778648340.644][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.1969"
+   } ],
+   "script": "arguments[0].scrollIntoView(true);"
+}
+[1778648340.644][INFO]: Waiting for pending navigations...
+[1778648340.645][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.648][INFO]: Waiting for pending navigations...
+[1778648340.648][INFO]: Done waiting for pending navigations. Status: ok
+[1778648340.648][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript null
+[1778648340.651][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ClickElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.1969"
+}
+[1778648340.651][INFO]: Waiting for pending navigations...
+[1778648340.651][INFO]: Done waiting for pending navigations. Status: ok
+[1778648341.679][INFO]: Waiting for pending navigations...
+[1778648341.680][INFO]: Done waiting for pending navigations. Status: ok
+[1778648341.680][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ClickElement ERROR element click intercepted: Element <div class="buvtMR">...</div> is not clickable at point (144, 7). Other element would receive the click: <div class="Bfhncs">...</div>
+  (Session info: chrome=148.0.7778.97)
+[1778648341.682][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.1969"
+   } ],
+   "script": "arguments[0].click();"
+}
+[1778648341.682][INFO]: Waiting for pending navigations...
+[1778648341.683][INFO]: Done waiting for pending navigations. Status: ok
+[1778648341.689][INFO]: Waiting for pending navigations...
+[1778648341.703][INFO]: Done waiting for pending navigations. Status: ok
+[1778648341.703][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript null
+[1778648344.715][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[@class='RG5Slk']"
+}
+[1778648344.716][INFO]: Waiting for pending navigations...
+[1778648344.717][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.732][INFO]: Waiting for pending navigations...
+[1778648344.732][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.732][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2056"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2057"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2058"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2059"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2060"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2061"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2062"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2063"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2064"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2065"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2066"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2067"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2068"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2069"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2070"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2071"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2072"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2073"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2074"
+}, "..." ]
+[1778648344.736][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[@class='HQe8jr']"
+}
+[1778648344.736][INFO]: Waiting for pending navigations...
+[1778648344.737][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.748][INFO]: Waiting for pending navigations...
+[1778648344.748][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.748][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2080"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2081"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2082"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2083"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2084"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2085"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2086"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2087"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2088"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2089"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2090"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2091"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2092"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2093"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2094"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2095"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2096"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2097"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2098"
+}, "..." ]
+[1778648344.751][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2056"
+}
+[1778648344.751][INFO]: Waiting for pending navigations...
+[1778648344.751][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.761][INFO]: Waiting for pending navigations...
+[1778648344.762][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.762][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s (Space Grey, 64 GB)"
+[1778648344.763][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2080"
+}
+[1778648344.763][INFO]: Waiting for pending navigations...
+[1778648344.764][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.768][INFO]: Waiting for pending navigations...
+[1778648344.768][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.768][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.771][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2057"
+}
+[1778648344.771][INFO]: Waiting for pending navigations...
+[1778648344.771][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.775][INFO]: Waiting for pending navigations...
+[1778648344.775][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.775][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 Plus (Silver, 128 GB)"
+[1778648344.776][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2081"
+}
+[1778648344.776][INFO]: Waiting for pending navigations...
+[1778648344.776][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.780][INFO]: Waiting for pending navigations...
+[1778648344.780][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.780][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "39% off"
+[1778648344.781][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2058"
+}
+[1778648344.781][INFO]: Waiting for pending navigations...
+[1778648344.782][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.785][INFO]: Waiting for pending navigations...
+[1778648344.785][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.785][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 Plus (Space Grey, 16 GB)"
+[1778648344.786][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2082"
+}
+[1778648344.786][INFO]: Waiting for pending navigations...
+[1778648344.787][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.790][INFO]: Waiting for pending navigations...
+[1778648344.790][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.790][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "35% off"
+[1778648344.792][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2059"
+}
+[1778648344.792][INFO]: Waiting for pending navigations...
+[1778648344.792][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.795][INFO]: Waiting for pending navigations...
+[1778648344.795][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.795][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Silver, 16 GB)"
+[1778648344.797][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2083"
+}
+[1778648344.797][INFO]: Waiting for pending navigations...
+[1778648344.797][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.800][INFO]: Waiting for pending navigations...
+[1778648344.800][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.800][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.802][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2060"
+}
+[1778648344.802][INFO]: Waiting for pending navigations...
+[1778648344.802][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.805][INFO]: Waiting for pending navigations...
+[1778648344.805][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.805][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 (Silver, 16 GB)"
+[1778648344.807][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2084"
+}
+[1778648344.807][INFO]: Waiting for pending navigations...
+[1778648344.807][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.810][INFO]: Waiting for pending navigations...
+[1778648344.810][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.810][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "28% off"
+[1778648344.811][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2061"
+}
+[1778648344.811][INFO]: Waiting for pending navigations...
+[1778648344.811][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.814][INFO]: Waiting for pending navigations...
+[1778648344.814][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.814][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s (Silver, 16 GB)"
+[1778648344.815][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2085"
+}
+[1778648344.815][INFO]: Waiting for pending navigations...
+[1778648344.816][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.818][INFO]: Waiting for pending navigations...
+[1778648344.819][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.819][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "32% off"
+[1778648344.820][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2062"
+}
+[1778648344.820][INFO]: Waiting for pending navigations...
+[1778648344.820][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.823][INFO]: Waiting for pending navigations...
+[1778648344.823][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.823][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple IPhone 4 (White, 8 GB)"
+[1778648344.824][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2086"
+}
+[1778648344.824][INFO]: Waiting for pending navigations...
+[1778648344.824][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.827][INFO]: Waiting for pending navigations...
+[1778648344.827][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.827][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "38% off"
+[1778648344.828][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2063"
+}
+[1778648344.828][INFO]: Waiting for pending navigations...
+[1778648344.829][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.831][INFO]: Waiting for pending navigations...
+[1778648344.831][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.831][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Rose Gold, 16 GB)"
+[1778648344.832][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2087"
+}
+[1778648344.832][INFO]: Waiting for pending navigations...
+[1778648344.833][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.835][INFO]: Waiting for pending navigations...
+[1778648344.835][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.835][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.837][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2064"
+}
+[1778648344.837][INFO]: Waiting for pending navigations...
+[1778648344.837][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.840][INFO]: Waiting for pending navigations...
+[1778648344.840][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.840][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Gold, 16 GB)"
+[1778648344.841][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2088"
+}
+[1778648344.841][INFO]: Waiting for pending navigations...
+[1778648344.841][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.844][INFO]: Waiting for pending navigations...
+[1778648344.845][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.845][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.846][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2065"
+}
+[1778648344.846][INFO]: Waiting for pending navigations...
+[1778648344.847][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.849][INFO]: Waiting for pending navigations...
+[1778648344.850][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.850][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s (Rose Gold, 16 GB)"
+[1778648344.851][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2089"
+}
+[1778648344.851][INFO]: Waiting for pending navigations...
+[1778648344.851][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.853][INFO]: Waiting for pending navigations...
+[1778648344.854][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.854][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "48% off"
+[1778648344.855][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2066"
+}
+[1778648344.855][INFO]: Waiting for pending navigations...
+[1778648344.855][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.857][INFO]: Waiting for pending navigations...
+[1778648344.858][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.858][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s (Gold, 16 GB)"
+[1778648344.859][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2090"
+}
+[1778648344.859][INFO]: Waiting for pending navigations...
+[1778648344.859][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.862][INFO]: Waiting for pending navigations...
+[1778648344.862][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.862][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "32% off"
+[1778648344.863][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2067"
+}
+[1778648344.863][INFO]: Waiting for pending navigations...
+[1778648344.864][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.867][INFO]: Waiting for pending navigations...
+[1778648344.867][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.867][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Space Grey, 64 GB)"
+[1778648344.868][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2091"
+}
+[1778648344.868][INFO]: Waiting for pending navigations...
+[1778648344.868][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.871][INFO]: Waiting for pending navigations...
+[1778648344.871][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.871][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "26% off"
+[1778648344.872][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2068"
+}
+[1778648344.872][INFO]: Waiting for pending navigations...
+[1778648344.872][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.875][INFO]: Waiting for pending navigations...
+[1778648344.875][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.875][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s (Silver, 64 GB)"
+[1778648344.876][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2092"
+}
+[1778648344.876][INFO]: Waiting for pending navigations...
+[1778648344.876][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.880][INFO]: Waiting for pending navigations...
+[1778648344.880][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.880][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.881][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2069"
+}
+[1778648344.881][INFO]: Waiting for pending navigations...
+[1778648344.881][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.884][INFO]: Waiting for pending navigations...
+[1778648344.884][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.884][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Rose Gold, 64 GB)"
+[1778648344.885][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2093"
+}
+[1778648344.885][INFO]: Waiting for pending navigations...
+[1778648344.885][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.888][INFO]: Waiting for pending navigations...
+[1778648344.888][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.888][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "26% off"
+[1778648344.889][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2070"
+}
+[1778648344.889][INFO]: Waiting for pending navigations...
+[1778648344.889][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.892][INFO]: Waiting for pending navigations...
+[1778648344.892][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.892][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 (Gold, 128 GB)"
+[1778648344.893][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2094"
+}
+[1778648344.893][INFO]: Waiting for pending navigations...
+[1778648344.893][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.896][INFO]: Waiting for pending navigations...
+[1778648344.896][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.896][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.897][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2071"
+}
+[1778648344.897][INFO]: Waiting for pending navigations...
+[1778648344.897][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.900][INFO]: Waiting for pending navigations...
+[1778648344.900][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.900][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s (Gold, 64 GB)"
+[1778648344.901][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2095"
+}
+[1778648344.901][INFO]: Waiting for pending navigations...
+[1778648344.901][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.904][INFO]: Waiting for pending navigations...
+[1778648344.904][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.904][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "30% off"
+[1778648344.906][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2072"
+}
+[1778648344.906][INFO]: Waiting for pending navigations...
+[1778648344.906][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.909][INFO]: Waiting for pending navigations...
+[1778648344.909][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.909][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 Plus (Silver, 16 GB)"
+[1778648344.910][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2096"
+}
+[1778648344.910][INFO]: Waiting for pending navigations...
+[1778648344.911][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.913][INFO]: Waiting for pending navigations...
+[1778648344.913][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.913][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "33% off"
+[1778648344.914][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2073"
+}
+[1778648344.915][INFO]: Waiting for pending navigations...
+[1778648344.915][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.917][INFO]: Waiting for pending navigations...
+[1778648344.917][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.917][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 5s (Gold, 16 GB)"
+[1778648344.918][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2097"
+}
+[1778648344.918][INFO]: Waiting for pending navigations...
+[1778648344.918][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.921][INFO]: Waiting for pending navigations...
+[1778648344.921][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.921][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "57% off"
+[1778648344.922][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2074"
+}
+[1778648344.922][INFO]: Waiting for pending navigations...
+[1778648344.923][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.925][INFO]: Waiting for pending navigations...
+[1778648344.925][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.925][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Silver, 64 GB)"
+[1778648344.926][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2098"
+}
+[1778648344.926][INFO]: Waiting for pending navigations...
+[1778648344.927][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.929][INFO]: Waiting for pending navigations...
+[1778648344.929][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.929][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "26% off"
+[1778648344.930][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2075"
+}
+[1778648344.930][INFO]: Waiting for pending navigations...
+[1778648344.931][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.933][INFO]: Waiting for pending navigations...
+[1778648344.933][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.933][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6s Plus (Gold, 64 GB)"
+[1778648344.934][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2099"
+}
+[1778648344.934][INFO]: Waiting for pending navigations...
+[1778648344.934][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.937][INFO]: Waiting for pending navigations...
+[1778648344.937][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.937][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "26% off"
+[1778648344.938][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2076"
+}
+[1778648344.938][INFO]: Waiting for pending navigations...
+[1778648344.939][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.941][INFO]: Waiting for pending navigations...
+[1778648344.941][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.941][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 (Space Grey, 64 GB)"
+[1778648344.942][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2100"
+}
+[1778648344.942][INFO]: Waiting for pending navigations...
+[1778648344.942][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.945][INFO]: Waiting for pending navigations...
+[1778648344.945][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.945][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "27% off"
+[1778648344.946][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2077"
+}
+[1778648344.946][INFO]: Waiting for pending navigations...
+[1778648344.946][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.949][INFO]: Waiting for pending navigations...
+[1778648344.949][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.949][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 6 Plus (Space Grey, 64 GB)"
+[1778648344.950][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2101"
+}
+[1778648344.950][INFO]: Waiting for pending navigations...
+[1778648344.950][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.979][INFO]: Waiting for pending navigations...
+[1778648344.985][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.986][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "31% off"
+[1778648344.987][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2078"
+}
+[1778648344.987][INFO]: Waiting for pending navigations...
+[1778648344.988][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.991][INFO]: Waiting for pending navigations...
+[1778648344.991][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.991][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 8 Plus (PRODUCT)RED (Red, 64 GB)"
+[1778648344.992][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2102"
+}
+[1778648344.992][INFO]: Waiting for pending navigations...
+[1778648344.992][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.995][INFO]: Waiting for pending navigations...
+[1778648344.995][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.995][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "34% off"
+[1778648344.996][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2079"
+}
+[1778648344.996][INFO]: Waiting for pending navigations...
+[1778648344.996][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.998][INFO]: Waiting for pending navigations...
+[1778648344.999][INFO]: Done waiting for pending navigations. Status: ok
+[1778648344.999][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "Apple iPhone 8 Plus (Space Grey, 64 GB)"
+[1778648344.999][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.6E0C98D83A456B6BD4D529DE3C7A77B8.e.2103"
+}
+[1778648344.999][INFO]: Waiting for pending navigations...
+[1778648345.000][INFO]: Done waiting for pending navigations. Status: ok
+[1778648345.002][INFO]: Waiting for pending navigations...
+[1778648345.002][INFO]: Done waiting for pending navigations. Status: ok
+[1778648345.002][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "33% off"
+[1778648345.004][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND Navigate {
+   "url": "https://www.flipkart.com/"
+}
+[1778648345.004][INFO]: Waiting for pending navigations...
+[1778648345.005][INFO]: Done waiting for pending navigations. Status: ok
+[1778648345.609][INFO]: Waiting for pending navigations...
+[1778648346.487][INFO]: Done waiting for pending navigations. Status: ok
+[1778648346.487][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE Navigate
+[1778648349.502][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "css selector",
+   "value": "button._2KpZ6l._2doB4z"
+}
+[1778648349.503][INFO]: Waiting for pending navigations...
+[1778648349.504][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.511][INFO]: Waiting for pending navigations...
+[1778648349.511][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.511][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement ERROR no such element: Unable to locate element: {"method":"css selector","selector":"button._2KpZ6l._2doB4z"}
+  (Session info: chrome=148.0.7778.97)
+[1778648349.516][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1778648349.516][INFO]: Waiting for pending navigations...
+[1778648349.516][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.521][INFO]: Waiting for pending navigations...
+[1778648349.521][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.521][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.455DE40768D19CF883583AFE74DC0E2B.e.2198"
+}
+[1778648349.525][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.455DE40768D19CF883583AFE74DC0E2B.e.2198"
+   } ],
+   "script": "/* isDisplayed */return (function(){return (function(){var g=this||self;\nfunction aa(a){var b=typeof a;if(\"object\"==b)if(a){if(a instanceof Array)return\"array\";if(a instanceof Object)return b;var c=Object.prototype.toString.call(a);if(\"[object Window]\"==c)return\"object\";if(\"[object Array]\"==c||\"number\"==typeof a.length&&\"undefined\"!=typeof a.splice&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"splice\"))return\"array\";if(\"[object Function]\"==c||\"undefined\"!=typeof a.call&&\"undefined\"!=typeof a.propertyIsEnumerable&&!a.propertyIsEnumerable(\"call\"))return\"function\"}else return\"null\";else if(\"function\"==\nb&&\"undefined\"==typeof a.call)return\"object\";return b}function ca(a,b){function c(){}c.prototype=b.prototype;a.prototype=new c;a.prototype.constructor=a};var da=Array.prototype.indexOf?function(a,b){return Array.prototype.indexOf.call(a,b,void 0)}:function(a,b){if(\"string\"===typeof a)return\"string\"!==typeof b||1!=b.length?-1:a.indexOf(b,0);for(var c=0;c\u003Ca.length;c++)if(c in a&&a[c]===b)return c;return-1},ea=Array.prototype.some?function(a,b){return Array.prototype.some.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&b.call(void 0,e[d],d,a))return!0;return!1},fa=Array.prototype.every?function(a,\nb){return Array.prototype.every.call(a,b,void 0)}:function(a,b){for(var c=a.length,e=\"string\"===typeof a?a.split(\"\"):a,d=0;d\u003Cc;d++)if(d in e&&!b.call(void 0,e[d],d,a))return!1;return!0};var ha={aliceblue:\"#f0f8ff\",antiquewhite:\"#faebd7\",aqua:\"#00ffff\",aquamarine:\"#7fffd4\",azure:\"#f0ffff\",beige:\"#f5f5dc\",bisque:\"#ffe4c4\",black:\"#000000\",blanchedalmond:\"#ffebcd\",blue:\"#0000ff\",blueviolet:\"#8a2be2\",brown:\"#a52a2a\",burlywood:\"#deb887\",cadetblue:\"#5f9ea0\",chartreuse:\"#7fff00\",chocolate:\"#d2691e\",coral:\"#ff7f50\",cornflowerblue:\"#6495ed\",cornsilk:\"#fff8dc\",crimson:\"#dc143c\",cyan:\"#00ffff\",darkblue:\"#00008b\",darkcyan:\"#008b8b\",darkgoldenrod:\"#b8860b\",darkgray:\"#a9a9a9\",darkgreen:\"#006400\",\ndarkgrey:\"#a9a9a9\",darkkhaki:\"#bdb76b\",darkmagenta:\"#8b008b\",darkolivegreen:\"#556b2f\",darkorange:\"#ff8c00\",darkorchid:\"#9932cc\",darkred:\"#8b0000\",darksalmon:\"#e9967a\",darkseagreen:\"#8fbc8f\",darkslateblue:\"#483d8b\",darkslategray:\"#2f4f4f\",darkslategrey:\"#2f4f4f\",darkturquoise:\"#00ced1\",darkviolet:\"#9400d3\",deeppink:\"#ff1493\",deepskyblue:\"#00bfff\",dimgray:\"#696969\",dimgrey:\"#696969\",dodgerblue:\"#1e90ff\",firebrick:\"#b22222\",floralwhite:\"#fffaf0\",forestgreen:\"#228b22\",fuchsia:\"#ff00ff\",gainsboro:\"#dcdcdc\",\nghostwhite:\"#f8f8ff\",gold:\"#ffd700\",goldenrod:\"#daa520\",gray:\"#808080\",green:\"#008000\",greenyellow:\"#adff2f\",grey:\"#808080\",honeydew:\"#f0fff0\",hotpink:\"#ff69b4\",indianred:\"#cd5c5c\",indigo:\"#4b0082\",ivory:\"#fffff0\",khaki:\"#f0e68c\",lavender:\"#e6e6fa\",lavenderblush:\"#fff0f5\",lawngreen:\"#7cfc00\",lemonchiffon:\"#fffacd\",lightblue:\"#add8e6\",lightcoral:\"#f08080\",lightcyan:\"#e0ffff\",lightgoldenrodyellow:\"#fafad2\",lightgray:\"#d3d3d3\",lightgreen:\"#90ee90\",lightgrey:\"#d3d3d3\",lightpink:\"#ffb6c1\",lightsalmon:\"#ffa07a\",\nlightseagreen:\"#20b2aa\",lightskyblue:\"#87cefa\",lightslategray:\"#778899\",lightslategrey:\"#778899\",lightsteelblue:\"#b0c4de\",lightyellow:\"#ffffe0\",lime:\"#00ff00\",limegreen:\"#32cd32\",linen:\"#faf0e6\",magenta:\"#ff00ff\",maroon:\"#800000\",mediumaquamarine:\"#66cdaa\",mediumblue:\"#0000cd\",mediumorchid:\"#ba55d3\",mediumpurple:\"#9370db\",mediumseagreen:\"#3cb371\",mediumslateblue:\"#7b68ee\",mediumspringgreen:\"#00fa9a\",mediumturquoise:\"#48d1cc\",mediumvioletred:\"#c71585\",midnightblue:\"#191970\",mintcream:\"#f5fffa\",mistyrose:\"#ffe4e1\",\nmoccasin:\"#ffe4b5\",navajowhite:\"#ffdead\",navy:\"#000080\",oldlace:\"#fdf5e6\",olive:\"#808000\",olivedrab:\"#6b8e23\",orange:\"#ffa500\",orangered:\"#ff4500\",orchid:\"#da70d6\",palegoldenrod:\"#eee8aa\",palegreen:\"#98fb98\",paleturquoise:\"#afeeee\",palevioletred:\"#db7093\",papayawhip:\"#ffefd5\",peachpuff:\"#ffdab9\",peru:\"#cd853f\",pink:\"#ffc0cb\",plum:\"#dda0dd\",powderblue:\"#b0e0e6\",purple:\"#800080\",red:\"#ff0000\",rosybrown:\"#bc8f8f\",royalblue:\"#4169e1\",saddlebrown:\"#8b4513\",salmon:\"#fa8072\",sandybrown:\"#f4a460\",seagreen:\"#2e8b57\",\nseashell:\"#fff5ee\",sienna:\"#a0522d\",silver:\"#c0c0c0\",skyblue:\"#87ceeb\",slateblue:\"#6a5acd\",slategray:\"#708090\",slategrey:\"#708090\",snow:\"#fffafa\",springgreen:\"#00ff7f\",steelblue:\"#4682b4\",tan:\"#d2b48c\",teal:\"#008080\",thistle:\"#d8bfd8\",tomato:\"#ff6347\",turquoise:\"#40e0d0\",violet:\"#ee82ee\",wheat:\"#f5deb3\",white:\"#ffffff\",whitesmoke:\"#f5f5f5\",yellow:\"#ffff00\",yellowgreen:\"#9acd32\"};var ia=\"backgroundColor borderTopColor borderRightColor borderBottomColor borderLeftColor color outlineColor\".split(\" \"),ja=/#([0-9a-fA-F])([0-9a-fA-F])([0-9a-fA-F])/,ka=/^#(?:[0-9a-f]{3}){1,2}$/i,la=/^(?:rgba)?\\((\\d{1,3}),\\s?(\\d{1,3}),\\s?(\\d{1,3}),\\s?(0|1|0\\.\\d*)\\)$/i,ma=/^(?:rgb)?\\((0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2}),\\s?(0|[1-9]\\d{0,2})\\)$/i;function m(a,b){this.code=a;this.a=p[a]||r;this.message=b||\"\";a=this.a.replace(/((?:^|\\s+)[a-z])/g,function(c){return c.toUpperCase().replace(/^[\\s\\xa0]+/g,\"\")});b=a.length-5;if(0>b||a.indexOf(\"Error\",b)!=b)a+=\"Error\";this.name=a;a=Error(this.message);a.name=this.name;this.stack=a.stack||\"\"}ca(m,Error);var r=\"unknown error\",p={15:\"element not selectable\",11:\"element not visible\"};p[31]=r;p[30]=r;p[24]=\"invalid cookie domain\";p[29]=\"invalid element coordinates\";p[12]=\"invalid element state\";\np[32]=\"invalid selector\";p[51]=\"invalid selector\";p[52]=\"invalid selector\";p[17]=\"javascript error\";p[405]=\"unsupported operation\";p[34]=\"move target out of bounds\";p[27]=\"no such alert\";p[7]=\"no such element\";p[8]=\"no such frame\";p[23]=\"no such window\";p[28]=\"script timeout\";p[33]=\"session not created\";p[10]=\"stale element reference\";p[21]=\"timeout\";p[25]=\"unable to set cookie\";p[26]=\"unexpected alert open\";p[13]=r;p[9]=\"unknown command\";var u=String.prototype.trim?function(a){return a.trim()}:function(a){return/^[\\s\\xa0]*([\\s\\S]*?)[\\s\\xa0]*$/.exec(a)[1]};\nfunction na(a,b){var c=0;a=u(String(a)).split(\".\");b=u(String(b)).split(\".\");for(var e=Math.max(a.length,b.length),d=0;0==c&&d\u003Ce;d++){var f=a[d]||\"\",h=b[d]||\"\";do{f=/(\\d*)(\\D*)(.*)/.exec(f)||[\"\",\"\",\"\",\"\"];h=/(\\d*)(\\D*)(.*)/.exec(h)||[\"\",\"\",\"\",\"\"];if(0==f[0].length&&0==h[0].length)break;c=v(0==f[1].length?0:parseInt(f[1],10),0==h[1].length?0:parseInt(h[1],10))||v(0==f[2].length,0==h[2].length)||v(f[2],h[2]);f=f[3];h=h[3]}while(0==c)}return c}function v(a,b){return a\u003Cb?-1:a>b?1:0};var w;a:{var oa=g.navigator;if(oa){var sa=oa.userAgent;if(sa){w=sa;break a}}w=\"\"}function x(a){return-1!=w.indexOf(a)};function y(){return x(\"Firefox\")||x(\"FxiOS\")}function A(){return(x(\"Chrome\")||x(\"CriOS\"))&&!x(\"Edge\")};function ta(a){return String(a).replace(/\\-([a-z])/g,function(b,c){return c.toUpperCase()})};function B(){return x(\"iPhone\")&&!x(\"iPod\")&&!x(\"iPad\")};function ua(a,b){var c=va;return Object.prototype.hasOwnProperty.call(c,a)?c[a]:c[a]=b(a)};var wa=x(\"Opera\"),C=x(\"Trident\")||x(\"MSIE\"),xa=x(\"Edge\"),ya=x(\"Gecko\")&&!(-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\"))&&!(x(\"Trident\")||x(\"MSIE\"))&&!x(\"Edge\"),za=-1!=w.toLowerCase().indexOf(\"webkit\")&&!x(\"Edge\");function Aa(){var a=g.document;return a?a.documentMode:void 0}var E;\na:{var F=\"\",G=function(){var a=w;if(ya)return/rv:([^\\);]+)(\\)|;)/.exec(a);if(xa)return/Edge\\/([\\d\\.]+)/.exec(a);if(C)return/\\b(?:MSIE|rv)[: ]([^\\);]+)(\\)|;)/.exec(a);if(za)return/WebKit\\/(\\S+)/.exec(a);if(wa)return/(?:Version)[ \\/]?(\\S+)/.exec(a)}();G&&(F=G?G[1]:\"\");if(C){var H=Aa();if(null!=H&&H>parseFloat(F)){E=String(H);break a}}E=F}var va={};function Ba(a){return ua(a,function(){return 0\u003C=na(E,a)})}var I;I=g.document&&C?Aa():void 0;var Ca=y(),Da=B()||x(\"iPod\"),Ea=x(\"iPad\"),Fa=x(\"Android\")&&!(A()||y()||x(\"Opera\")||x(\"Silk\")),Ga=A(),Ha=x(\"Safari\")&&!(A()||x(\"Coast\")||x(\"Opera\")||x(\"Edge\")||x(\"Edg/\")||x(\"OPR\")||y()||x(\"Silk\")||x(\"Android\"))&&!(B()||x(\"iPad\")||x(\"iPod\"));function J(a){return(a=a.exec(w))?a[1]:\"\"}(function(){if(Ca)return J(/Firefox\\/([0-9.]+)/);if(C||xa||wa)return E;if(Ga)return B()||x(\"iPad\")||x(\"iPod\")?J(/CriOS\\/([0-9.]+)/):J(/Chrome\\/([0-9.]+)/);if(Ha&&!(B()||x(\"iPad\")||x(\"iPod\")))return J(/Version\\/([0-9.]+)/);if(Da||Ea){var a=/Version\\/(\\S+).*Mobile\\/(\\S+)/.exec(w);if(a)return a[1]+\".\"+a[2]}else if(Fa)return(a=J(/Android\\s+([0-9.]+)/))?a:J(/Version\\/([0-9.]+)/);return\"\"})();var K;if(K=C)K=!(9\u003C=Number(I));var Ia=K;function L(a,b){this.x=void 0!==a?a:0;this.y=void 0!==b?b:0}L.prototype.ceil=function(){this.x=Math.ceil(this.x);this.y=Math.ceil(this.y);return this};L.prototype.floor=function(){this.x=Math.floor(this.x);this.y=Math.floor(this.y);return this};L.prototype.round=function(){this.x=Math.round(this.x);this.y=Math.round(this.y);return this};function M(a,b){this.width=a;this.height=b}M.prototype.aspectRatio=function(){return this.width/this.height};M.prototype.ceil=function(){this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};M.prototype.floor=function(){this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};M.prototype.round=function(){this.width=Math.round(this.width);this.height=Math.round(this.height);return this};function N(a){return 9==a.nodeType?a:a.ownerDocument||a.document}function Ja(a,b){a&&(a=a.parentNode);for(var c=0;a;){if(b(a))return a;a=a.parentNode;c++}return null}function Ka(a){this.a=a||g.document||document};function P(a,b){b&&\"string\"!==typeof b&&(b=b.toString());return!!a&&1==a.nodeType&&(!b||a.tagName.toUpperCase()==b)};function Q(a,b,c,e){this.f=a;this.a=b;this.b=c;this.c=e}Q.prototype.ceil=function(){this.f=Math.ceil(this.f);this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.c=Math.ceil(this.c);return this};Q.prototype.floor=function(){this.f=Math.floor(this.f);this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.c=Math.floor(this.c);return this};Q.prototype.round=function(){this.f=Math.round(this.f);this.a=Math.round(this.a);this.b=Math.round(this.b);this.c=Math.round(this.c);return this};function R(a,b,c,e){this.a=a;this.b=b;this.width=c;this.height=e}R.prototype.ceil=function(){this.a=Math.ceil(this.a);this.b=Math.ceil(this.b);this.width=Math.ceil(this.width);this.height=Math.ceil(this.height);return this};R.prototype.floor=function(){this.a=Math.floor(this.a);this.b=Math.floor(this.b);this.width=Math.floor(this.width);this.height=Math.floor(this.height);return this};\nR.prototype.round=function(){this.a=Math.round(this.a);this.b=Math.round(this.b);this.width=Math.round(this.width);this.height=Math.round(this.height);return this};var La=\"function\"===typeof ShadowRoot;function S(a){for(a=a.parentNode;a&&1!=a.nodeType&&9!=a.nodeType&&11!=a.nodeType;)a=a.parentNode;return P(a)?a:null}\nfunction T(a,b){b=ta(b);if(\"float\"==b||\"cssFloat\"==b||\"styleFloat\"==b)b=Ia?\"styleFloat\":\"cssFloat\";a:{var c=b;var e=N(a);if(e.defaultView&&e.defaultView.getComputedStyle&&(e=e.defaultView.getComputedStyle(a,null))){c=e[c]||e.getPropertyValue(c)||\"\";break a}c=\"\"}a=c||Ma(a,b);if(null===a)a=null;else if(0\u003C=da(ia,b)){b:{var d=a.match(la);if(d&&(b=Number(d[1]),c=Number(d[2]),e=Number(d[3]),d=Number(d[4]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e&&0\u003C=d&&1>=d)){b=[b,c,e,d];break b}b=null}if(!b)b:{if(e=a.match(ma))if(b=\nNumber(e[1]),c=Number(e[2]),e=Number(e[3]),0\u003C=b&&255>=b&&0\u003C=c&&255>=c&&0\u003C=e&&255>=e){b=[b,c,e,1];break b}b=null}if(!b)b:{b=a.toLowerCase();c=ha[b.toLowerCase()];if(!c&&(c=\"#\"==b.charAt(0)?b:\"#\"+b,4==c.length&&(c=c.replace(ja,\"#$1$1$2$2$3$3\")),!ka.test(c))){b=null;break b}b=[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16),1]}a=b?\"rgba(\"+b.join(\", \")+\")\":a}return a}\nfunction Ma(a,b){var c=a.currentStyle||a.style,e=c[b];void 0===e&&\"function\"==aa(c.getPropertyValue)&&(e=c.getPropertyValue(b));return\"inherit\"!=e?void 0!==e?e:null:(a=S(a))?Ma(a,b):null}\nfunction U(a,b,c){function e(h){var n=V(h);return 0\u003Cn.height&&0\u003Cn.width?!0:P(h,\"PATH\")&&(0\u003Cn.height||0\u003Cn.width)?(h=T(h,\"stroke-width\"),!!h&&0\u003CparseInt(h,10)):\"hidden\"!=T(h,\"overflow\")&&ea(h.childNodes,function(D){return 3==D.nodeType||P(D)&&e(D)})}function d(h){return Na(h)==W&&fa(h.childNodes,function(n){return!P(n)||d(n)||!e(n)})}if(!P(a))throw Error(\"Argument to isShown must be of type Element\");if(P(a,\"BODY\"))return!0;if(P(a,\"OPTION\")||P(a,\"OPTGROUP\"))return a=Ja(a,function(h){return P(h,\"SELECT\")}),\n!!a&&U(a,!0,c);var f=Oa(a);if(f)return!!f.image&&0\u003Cf.rect.width&&0\u003Cf.rect.height&&U(f.image,b,c);if(P(a,\"INPUT\")&&\"hidden\"==a.type.toLowerCase()||P(a,\"NOSCRIPT\"))return!1;f=T(a,\"visibility\");return\"collapse\"!=f&&\"hidden\"!=f&&c(a)&&(b||0!=Pa(a))&&e(a)?!d(a):!1}var W=\"hidden\";\nfunction Na(a){function b(k){function l(ba){if(ba==h)return!0;var pa=T(ba,\"display\");return 0==pa.lastIndexOf(\"inline\",0)||\"contents\"==pa||\"absolute\"==qa&&\"static\"==T(ba,\"position\")?!1:!0}var qa=T(k,\"position\");if(\"fixed\"==qa)return ra=!0,k==h?null:h;for(k=S(k);k&&!l(k);)k=S(k);return k}function c(k){var l=k;if(\"visible\"==D)if(k==h&&n)l=n;else if(k==n)return{x:\"visible\",y:\"visible\"};l={x:T(l,\"overflow-x\"),y:T(l,\"overflow-y\")};k==h&&(l.x=\"visible\"==l.x?\"auto\":l.x,l.y=\"visible\"==l.y?\"auto\":l.y);return l}\nfunction e(k){if(k==h){var l=(new Ka(f)).a;k=l.scrollingElement?l.scrollingElement:za||\"CSS1Compat\"!=l.compatMode?l.body||l.documentElement:l.documentElement;l=l.parentWindow||l.defaultView;k=C&&Ba(\"10\")&&l.pageYOffset!=k.scrollTop?new L(k.scrollLeft,k.scrollTop):new L(l.pageXOffset||k.scrollLeft,l.pageYOffset||k.scrollTop)}else k=new L(k.scrollLeft,k.scrollTop);return k}var d=Qa(a),f=N(a),h=f.documentElement,n=f.body,D=T(h,\"overflow\"),ra;for(a=b(a);a;a=b(a)){var q=c(a);if(\"visible\"!=q.x||\"visible\"!=\nq.y){var t=V(a);if(0==t.width||0==t.height)return W;var z=d.a\u003Ct.a,O=d.b\u003Ct.b;if(z&&\"hidden\"==q.x||O&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||O&&\"visible\"!=q.y){z=e(a);O=d.b\u003Ct.b-z.y;if(d.a\u003Ct.a-z.x&&\"visible\"!=q.x||O&&\"visible\"!=q.x)return W;d=Na(a);return d==W?W:\"scroll\"}z=d.c>=t.a+t.width;t=d.f>=t.b+t.height;if(z&&\"hidden\"==q.x||t&&\"hidden\"==q.y)return W;if(z&&\"visible\"!=q.x||t&&\"visible\"!=q.y){if(ra&&(q=e(a),d.c>=h.scrollWidth-q.x||d.a>=h.scrollHeight-q.y))return W;d=Na(a);return d==W?W:\"scroll\"}}}return\"none\"}\nfunction V(a){var b=Oa(a);if(b)return b.rect;if(P(a,\"HTML\"))return a=N(a),a=((a?a.parentWindow||a.defaultView:window)||window).document,a=\"CSS1Compat\"==a.compatMode?a.documentElement:a.body,a=new M(a.clientWidth,a.clientHeight),new R(0,0,a.width,a.height);try{var c=a.getBoundingClientRect()}catch(e){return new R(0,0,0,0)}b=new R(c.left,c.top,c.right-c.left,c.bottom-c.top);C&&a.ownerDocument.body&&(a=N(a),b.a-=a.documentElement.clientLeft+a.body.clientLeft,b.b-=a.documentElement.clientTop+a.body.clientTop);\nreturn b}\nfunction Oa(a){var b=P(a,\"MAP\");if(!b&&!P(a,\"AREA\"))return null;var c=b?a:P(a.parentNode,\"MAP\")?a.parentNode:null,e=null,d=null;if(c&&c.name){e='*[usemap=\"#'+c.name+'\"]';c=N(c);var f;if(f=\"function\"!=aa(c.querySelector)&&C&&(C?0\u003C=na(I,8):Ba(8))){f=c.querySelector;var h=typeof f;f=!(\"object\"==h&&null!=f||\"function\"==h)}if(f)throw Error(\"CSS selection is not supported\");if(!e)throw new m(32,\"No selector specified\");e=u(e);try{var n=c.querySelector(e)}catch(D){throw new m(32,\"An invalid or illegal selector was specified\");}if(e=\nn&&1==n.nodeType?n:null)d=V(e),b||\"default\"==a.shape.toLowerCase()||(a=Ra(a),b=Math.min(Math.max(a.a,0),d.width),n=Math.min(Math.max(a.b,0),d.height),d=new R(b+d.a,n+d.b,Math.min(a.width,d.width-b),Math.min(a.height,d.height-n)))}return{image:e,rect:d||new R(0,0,0,0)}}\nfunction Ra(a){var b=a.shape.toLowerCase();a=a.coords.split(\",\");if(\"rect\"==b&&4==a.length){b=a[0];var c=a[1];return new R(b,c,a[2]-b,a[3]-c)}if(\"circle\"==b&&3==a.length)return b=a[2],new R(a[0]-b,a[1]-b,2*b,2*b);if(\"poly\"==b&&2\u003Ca.length){b=a[0];c=a[1];for(var e=b,d=c,f=2;f+1\u003Ca.length;f+=2)b=Math.min(b,a[f]),e=Math.max(e,a[f]),c=Math.min(c,a[f+1]),d=Math.max(d,a[f+1]);return new R(b,c,e-b,d-c)}return new R(0,0,0,0)}function Qa(a){a=V(a);return new Q(a.b,a.a+a.width,a.b+a.height,a.a)}\nfunction Pa(a){if(Ia){if(\"relative\"==T(a,\"position\"))return 1;a=T(a,\"filter\");return(a=a.match(/^alpha\\(opacity=(\\d*)\\)/)||a.match(/^progid:DXImageTransform.Microsoft.Alpha\\(Opacity=(\\d*)\\)/))?Number(a[1])/100:1}return Sa(a)}function Sa(a){var b=1,c=T(a,\"opacity\");c&&(b=Number(c));(a=S(a))&&(b*=Sa(a));return b};function Ta(a,b){function c(e){if(P(e)&&\"none\"==T(e,\"display\"))return!1;var d;if((d=e.parentNode)&&d.shadowRoot&&void 0!==e.assignedSlot)d=e.assignedSlot?e.assignedSlot.parentNode:null;else if(e.getDestinationInsertionPoints){var f=e.getDestinationInsertionPoints();0\u003Cf.length&&(d=f[f.length-1])}if(La&&d instanceof ShadowRoot){if(d.host.shadowRoot&&d.host.shadowRoot!==d)return!1;d=d.host}return!d||9!=d.nodeType&&11!=d.nodeType?d&&P(d,\"DETAILS\")&&!d.open&&!P(e,\"SUMMARY\")?!1:!!d&&c(d):!0}return U(a,\n!!b,c)}var X=[\"_\"],Y=g;X[0]in Y||\"undefined\"==typeof Y.execScript||Y.execScript(\"var \"+X[0]);for(var Z;X.length&&(Z=X.shift());)X.length||void 0===Ta?Y[Z]&&Y[Z]!==Object.prototype[Z]?Y=Y[Z]:Y=Y[Z]={}:Y[Z]=Ta;; return this._.apply(null,arguments);}).apply({navigator:typeof window!='undefined'?window.navigator:null,document:typeof window!='undefined'?window.document:null}, arguments);}\n).apply(null, arguments);"
+}
+[1778648349.525][INFO]: Waiting for pending navigations...
+[1778648349.526][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.530][INFO]: Waiting for pending navigations...
+[1778648349.531][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.531][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ExecuteScript true
+[1778648349.533][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND ClearElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.455DE40768D19CF883583AFE74DC0E2B.e.2198"
+}
+[1778648349.533][INFO]: Waiting for pending navigations...
+[1778648349.533][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.550][INFO]: Waiting for pending navigations...
+[1778648349.550][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.551][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE ClearElement
+[1778648349.553][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND TypeElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.455DE40768D19CF883583AFE74DC0E2B.e.2198",
+   "text": "Coffee Mug",
+   "value": [ "C", "o", "f", "f", "e", "e", " ", "M", "u", "g" ]
+}
+[1778648349.553][INFO]: Waiting for pending navigations...
+[1778648349.553][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.582][INFO]: Waiting for pending navigations...
+[1778648349.582][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.582][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE TypeElement
+[1778648349.584][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND TypeElement {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.455DE40768D19CF883583AFE74DC0E2B.e.2198",
+   "text": "",
+   "value": [ "" ]
+}
+[1778648349.584][INFO]: Waiting for pending navigations...
+[1778648349.584][INFO]: Done waiting for pending navigations. Status: ok
+[1778648349.599][INFO]: Waiting for pending navigations...
+[1778648351.276][INFO]: Done waiting for pending navigations. Status: ok
+[1778648351.276][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE TypeElement
+[1778648356.285][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//span[contains(text(),'Ratings') or contains(text(),'Reviews')]"
+}
+[1778648356.285][INFO]: Waiting for pending navigations...
+[1778648356.286][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.301][INFO]: Waiting for pending navigations...
+[1778648356.301][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.301][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3430"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3431"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3432"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3433"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3434"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3435"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3436"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3437"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3438"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3439"
+} ]
+[1778648356.305][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3430"
+}
+[1778648356.305][INFO]: Waiting for pending navigations...
+[1778648356.306][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.311][INFO]: Waiting for pending navigations...
+[1778648356.311][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.311][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "108 Ratings"
+[1778648356.312][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3431"
+}
+[1778648356.312][INFO]: Waiting for pending navigations...
+[1778648356.313][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.318][INFO]: Waiting for pending navigations...
+[1778648356.318][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.318][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "15 Reviews"
+[1778648356.321][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3432"
+}
+[1778648356.321][INFO]: Waiting for pending navigations...
+[1778648356.321][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.326][INFO]: Waiting for pending navigations...
+[1778648356.326][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.326][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "564 Ratings"
+[1778648356.327][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3433"
+}
+[1778648356.327][INFO]: Waiting for pending navigations...
+[1778648356.328][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.331][INFO]: Waiting for pending navigations...
+[1778648356.332][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.332][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "33 Reviews"
+[1778648356.333][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3434"
+}
+[1778648356.333][INFO]: Waiting for pending navigations...
+[1778648356.333][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.338][INFO]: Waiting for pending navigations...
+[1778648356.339][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.339][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "1,975 Ratings"
+[1778648356.340][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3435"
+}
+[1778648356.340][INFO]: Waiting for pending navigations...
+[1778648356.340][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.344][INFO]: Waiting for pending navigations...
+[1778648356.344][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.344][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "117 Reviews"
+[1778648356.345][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3436"
+}
+[1778648356.345][INFO]: Waiting for pending navigations...
+[1778648356.345][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.348][INFO]: Waiting for pending navigations...
+[1778648356.349][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.349][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "325 Ratings"
+[1778648356.350][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3437"
+}
+[1778648356.350][INFO]: Waiting for pending navigations...
+[1778648356.350][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.353][INFO]: Waiting for pending navigations...
+[1778648356.354][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.354][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "23 Reviews"
+[1778648356.355][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3438"
+}
+[1778648356.355][INFO]: Waiting for pending navigations...
+[1778648356.355][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.358][INFO]: Waiting for pending navigations...
+[1778648356.359][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.359][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "272 Ratings"
+[1778648356.360][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND GetElementText {
+   "id": "f.ABEC7CEAB235F001D7A948749E62A406.d.DB9D5B32636972E03DD40D038299B14D.e.3439"
+}
+[1778648356.360][INFO]: Waiting for pending navigations...
+[1778648356.360][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.363][INFO]: Waiting for pending navigations...
+[1778648356.363][INFO]: Done waiting for pending navigations. Status: ok
+[1778648356.363][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE GetElementText "51 Reviews"
+[1778648356.367][INFO]: [bba1579a1c423d27b966c7e698f5e954] COMMAND CloseWindow {
+}
+[1778648356.536][INFO]: [bba1579a1c423d27b966c7e698f5e954] RESPONSE CloseWindow [  ]
